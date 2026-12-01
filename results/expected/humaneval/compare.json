@@ -1,0 +1,720 @@
+{
+  "schema": "poisson-trace.compare/1",
+  "verdict": "no significant difference",
+  "sentence": "the gap could be chance",
+  "prove": {
+    "version": "0.5.0",
+    "store": "runs"
+  },
+  "runs": {
+    "a": {
+      "run_id": "20260905T185407Z-0313",
+      "run_name": "golden-pilot 2026-09-05 a",
+      "target_id": "golden-pilot/gpt-4o-mini-2024-07-18@v0",
+      "t_unit": "tool_calls",
+      "status": "complete",
+      "cap": 1000,
+      "tally": {
+        "rows": 10496,
+        "with_outcome": 10496,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      },
+      "placement": {
+        "placed": 10496,
+        "died": 1338,
+        "ended": 9158,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    },
+    "b": {
+      "run_id": "20260905T195009Z-18ac",
+      "run_name": "golden-pilot 2026-09-05 b",
+      "target_id": "golden-pilot/gpt-4o-mini-2024-07-18@v0",
+      "t_unit": "tool_calls",
+      "status": "complete",
+      "cap": 1000,
+      "tally": {
+        "rows": 10496,
+        "with_outcome": 10496,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      },
+      "placement": {
+        "placed": 10496,
+        "died": 1387,
+        "ended": 9109,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    }
+  },
+  "events": [
+    "crashed",
+    "failed_assertion"
+  ],
+  "clock": {
+    "unit": "leaf span index",
+    "by": "kind"
+  },
+  "at": [],
+  "comparison": {
+    "cells": 328,
+    "excluded_cells": {
+      "a_only": 0,
+      "b_only": 0
+    },
+    "observed_a": 1338.0,
+    "expected_a": 1356.944495850106,
+    "variance": 139.63533209095107,
+    "statistic": 2.570222862942166,
+    "p": 0.1088923899690118,
+    "alpha": 0.05,
+    "direction": "runs die later in A (before) than in B (after): runs die earlier in B",
+    "paired": false,
+    "hazard_ratio": 1.1453052781368762,
+    "hazard_ratio_lo": 0.9702591007384188,
+    "hazard_ratio_hi": 1.3519318490595917,
+    "mde_hazard_ratio": 1.267550306922529,
+    "max_mde_hr": 1.3,
+    "verdict": "no significant difference",
+    "guidance": null
+  },
+  "per_cause": [
+    {
+      "cause": "llm",
+      "deaths_a": 8,
+      "deaths_b": 11,
+      "statistic": 0.4586994727592261,
+      "p": 0.4982324042760962,
+      "q": 0.4982324042760962,
+      "mde_hazard_ratio": 4.602849332312983
+    },
+    {
+      "cause": "tool",
+      "deaths_a": 1330,
+      "deaths_b": 1376,
+      "statistic": 2.2985379627879725,
+      "p": 0.1294958399079431,
+      "q": 0.2589916798158862,
+      "mde_hazard_ratio": 1.2711823945582108
+    }
+  ],
+  "steps": {
+    "a": [
+      {
+        "step": 1,
+        "reached": 10496,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10488
+          },
+          {
+            "label": "agent",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 10496,
+        "ended_here": 10270,
+        "ends": {
+          "died": 1316,
+          "ended": 8954,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 1316
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 72
+          },
+          {
+            "label": "tool",
+            "count": 10424
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 226,
+        "ended_here": 38,
+        "ends": {
+          "died": 8,
+          "ended": 30,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 8
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 162
+          },
+          {
+            "label": "tool",
+            "count": 64
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "reached": 188,
+        "ended_here": 138,
+        "ends": {
+          "died": 0,
+          "ended": 138,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 34
+          },
+          {
+            "label": "tool",
+            "count": 154
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "reached": 50,
+        "ended_here": 33,
+        "ends": {
+          "died": 0,
+          "ended": 33,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 16
+          },
+          {
+            "label": "tool",
+            "count": 34
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "reached": 17,
+        "ended_here": 11,
+        "ends": {
+          "died": 10,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 10
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          },
+          {
+            "label": "tool",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 5
+          },
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "reached": 6,
+        "ended_here": 2,
+        "ends": {
+          "died": 0,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          },
+          {
+            "label": "tool",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          },
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "reached": 4,
+        "ended_here": 2,
+        "ends": {
+          "died": 2,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          },
+          {
+            "label": "tool",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "reached": 2,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          },
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "reached": 1,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ]
+      }
+    ],
+    "b": [
+      {
+        "step": 1,
+        "reached": 10496,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10485
+          },
+          {
+            "label": "agent",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 10496,
+        "ended_here": 10283,
+        "ends": {
+          "died": 1349,
+          "ended": 8934,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 1349
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 61
+          },
+          {
+            "label": "tool",
+            "count": 10435
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 213,
+        "ended_here": 34,
+        "ends": {
+          "died": 14,
+          "ended": 20,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 11
+          },
+          {
+            "label": "tool",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 163
+          },
+          {
+            "label": "tool",
+            "count": 50
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "reached": 179,
+        "ended_here": 124,
+        "ends": {
+          "died": 1,
+          "ended": 123,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 27
+          },
+          {
+            "label": "tool",
+            "count": 152
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "reached": 55,
+        "ended_here": 27,
+        "ends": {
+          "died": 0,
+          "ended": 27,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 28
+          },
+          {
+            "label": "tool",
+            "count": 27
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "reached": 28,
+        "ended_here": 16,
+        "ends": {
+          "died": 13,
+          "ended": 3,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 13
+          }
+        ],
+        "labels": [
+          {
+            "label": "tool",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "reached": 12,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "reached": 12,
+        "ended_here": 11,
+        "ends": {
+          "died": 10,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "tool",
+            "count": 10
+          }
+        ],
+        "labels": [
+          {
+            "label": "tool",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "reached": 1,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "reached": 1,
+        "ended_here": 1,
+        "ends": {
+          "died": 0,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "tool",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 12,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      }
+    ]
+  },
+  "cannot_say": [
+    "The step index is where the run stopped, not why. A run that died at a tool step may have gone wrong three steps earlier.",
+    "Capped runs are censored at their last recorded step. If they would have died soon after, the curve is optimistic by that much. A run that timed out ends where it stopped, counted beside the kinds and not as a death; the header counts both.",
+    "Excluded rows are not on the curve; the header counts them by reason.",
+    "On one run, this is a description. Only a comparison of two stored runs on the same cells says whether anything moved, and only within what it could not have detected."
+  ],
+  "failure_taxonomy_diff": {
+    "taxonomy_sha256": {
+      "a": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba",
+      "b": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba"
+    },
+    "same_rules": true,
+    "tries": {
+      "a": 10496,
+      "b": 10496
+    },
+    "kinds": [
+      {
+        "failure_kind": "step_limit",
+        "a": 1,
+        "b": 0
+      },
+      {
+        "failure_kind": "unclassified_error",
+        "a": 1337,
+        "b": 1387
+      }
+    ],
+    "signals": [
+      {
+        "signal": "over_budget",
+        "a": 1,
+        "b": 0
+      }
+    ],
+    "labels_without_kind": [
+      {
+        "label": "crashed",
+        "a": 8,
+        "b": 11
+      },
+      {
+        "label": "failed_assertion",
+        "a": 1329,
+        "b": 1376
+      }
+    ]
+  },
+  "next": "poisson-trace fix-check \"golden-pilot 2026-09-05 a\" \"golden-pilot 2026-09-05 b\" --store runs --event failed_assertion --event crashed --inputs all"
+}

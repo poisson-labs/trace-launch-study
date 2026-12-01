@@ -1,0 +1,45 @@
+[project]
+name = "trace-launch-study"
+version = "1.0.0"
+description = "The stored runs, the analysis scripts and the pre-registrations behind the post \"11% to 33%\": how often re-running a failing input on an unchanged agent brings it back \"fixed\", on four real agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11,<3.13"
+authors = [{ name = "Poisson Labs", email = "work@poissonlabs.ai" }]
+maintainers = [{ name = "Poisson Labs", email = "work@poissonlabs.ai" }]
+dependencies = [
+    "poisson-prove==0.5.0",
+    "poisson-trace==0.2.0",
+    "numpy==2.4.6",
+    "pandas==3.1.2",
+    "pyarrow==26.0.1",
+    "scipy==1.17.1",
+]
+
+[project.urls]
+Homepage = "https://poissonlabs.ai/research/trace-launch-study/"
+Repository = "https://github.com/poisson-labs/trace-launch-study"
+Issues = "https://github.com/poisson-labs/trace-launch-study/issues"
+
+[dependency-groups]
+dev = ["pytest==9.2.0", "ruff==0.17.6"]
+
+# The scripts are run in place. Nothing here is built or installed as a package.
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 110
+src = ["scripts"]
+target-version = "py311"
+
+[tool.ruff.lint.per-file-ignores]
+# The three analysis scripts are kept as they were run on 2026-09-28, apart from the edits the
+# README lists, lint findings included.
+"scripts/naive.py" = ["ALL"]
+"scripts/view.py" = ["ALL"]
+"scripts/consistency.py" = ["ALL"]

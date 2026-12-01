@@ -1,0 +1,28 @@
+{
+ "label": "tau2 T.4 arm A: reps 0-21 vs 22-43",
+ "store": "runs",
+ "a": "t4a-reps00-21",
+ "candidate": "t4a-reps22-43",
+ "events": [
+  "max_steps",
+  "too_many_errors",
+  "unsolved"
+ ],
+ "rows_a": 1034,
+ "rows_candidate": 1034,
+ "replicates": 22,
+ "failing_inputs_in_a": 603,
+ "deaths_in_candidate": 601,
+ "fixed_on_one_rerun": 131,
+ "fixed_on_one_rerun_share": 0.21724709784411278,
+ "fixed_on_one_rerun_wilson95": [
+  0.18617869304548787,
+  0.25189529644654707
+ ],
+ "fixed_within_three_reruns": 219,
+ "fixed_within_three_reruns_share": 0.36318407960199006,
+ "fixed_within_three_reruns_wilson95": [
+  0.32577719856891535,
+  0.40232311892723055
+ ]
+}

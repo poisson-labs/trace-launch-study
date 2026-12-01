@@ -1,0 +1,54 @@
+{
+ "label": "tau2 R.1: R vs R'",
+ "store": "public/same-run-twice/runs",
+ "a": "20260915T210140Z-4847",
+ "candidate": "20260915T211148Z-965d",
+ "events": [
+  "unsolved"
+ ],
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "unit": "cell"
+ },
+ "naive_json_checked": "out/tau2-r1/naive.json",
+ "overall": {
+  "episodes": 400,
+  "failures": 222,
+  "p": 0.555,
+  "C": 0.7915057915057915,
+  "kappa": 0.5314736887770595,
+  "failing_inputs_in_a": 110,
+  "fixed_on_one_rerun": 21,
+  "fixed_on_one_rerun_share": 0.19090909090909092,
+  "fixed_within_three_reruns": 45,
+  "fixed_within_three_reruns_share": 0.4090909090909091,
+  "cells": 50,
+  "cells_always_fail": 12,
+  "cells_never_fail": 9,
+  "cells_mixed": 29,
+  "share_of_failures_in_always_failing_cells": 0.43243243243243246,
+  "task_clustered_95": {
+   "p": [
+    0.45,
+    0.6625624999999996
+   ],
+   "C": [
+    0.720549506387921,
+    0.8548116618075802
+   ],
+   "kappa": [
+    0.40474828167458615,
+    0.6495892874229992
+   ],
+   "fixed_on_one_rerun_share": [
+    0.11475409836065574,
+    0.27966949152542364
+   ],
+   "fixed_within_three_reruns_share": [
+    0.26732673267326734,
+    0.5585730892182504
+   ]
+  }
+ }
+}

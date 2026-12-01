@@ -1,0 +1,7710 @@
+{
+  "schema": "poisson-trace.compare/1",
+  "verdict": "no significant difference",
+  "sentence": "the gap could be chance",
+  "prove": {
+    "version": "0.5.0",
+    "store": "runs"
+  },
+  "runs": {
+    "a": {
+      "run_id": "t4a-reps00-21",
+      "run_name": "tau2-airline 2026-09-17 b",
+      "target_id": "tau2-airline/gpt-4.1-mini-2025-04-14@v0",
+      "t_unit": "steps",
+      "status": "partial",
+      "cap": 1000,
+      "tally": {
+        "rows": 2205,
+        "with_outcome": 2073,
+        "no_outcome": 132,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 132
+      },
+      "placement": {
+        "placed": 1034,
+        "died": 603,
+        "ended": 431,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    },
+    "b": {
+      "run_id": "t4a-reps22-43",
+      "run_name": "tau2-airline 2026-09-17 c",
+      "target_id": "tau2-airline/gpt-4.1-mini-2025-04-14@v0",
+      "t_unit": "steps",
+      "status": "partial",
+      "cap": 1000,
+      "tally": {
+        "rows": 2205,
+        "with_outcome": 2073,
+        "no_outcome": 132,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 132
+      },
+      "placement": {
+        "placed": 1034,
+        "died": 601,
+        "ended": 433,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    }
+  },
+  "events": [
+    "max_steps",
+    "too_many_errors",
+    "unsolved"
+  ],
+  "clock": {
+    "unit": "leaf span index",
+    "by": "kind"
+  },
+  "at": [],
+  "comparison": {
+    "cells": 47,
+    "excluded_cells": {
+      "a_only": 0,
+      "b_only": 0
+    },
+    "observed_a": 603.0,
+    "expected_a": 600.7639457591666,
+    "variance": 215.6521523387858,
+    "statistic": 0.02318520132409379,
+    "p": 0.8789764498941419,
+    "alpha": 0.05,
+    "direction": "runs die earlier in A (before) than in B (after): runs die later in B",
+    "paired": false,
+    "hazard_ratio": 0.9896847697575836,
+    "hazard_ratio_lo": 0.8660306579376835,
+    "hazard_ratio_hi": 1.1309945375635893,
+    "mde_hazard_ratio": 1.2101900407329618,
+    "max_mde_hr": 1.3,
+    "verdict": "no significant difference",
+    "guidance": null
+  },
+  "per_cause": [
+    {
+      "cause": "llm",
+      "deaths_a": 603,
+      "deaths_b": 601,
+      "statistic": 0.02318520132409379,
+      "p": 0.8789764498941419,
+      "q": 0.8789764498941419,
+      "mde_hazard_ratio": 1.2101900407329618
+    }
+  ],
+  "steps": {
+    "a": [
+      {
+        "step": 1,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "reached": 1034,
+        "ended_here": 1,
+        "ends": {
+          "died": 0,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "reached": 1033,
+        "ended_here": 10,
+        "ends": {
+          "died": 0,
+          "ended": 10,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1033
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "reached": 1023,
+        "ended_here": 6,
+        "ends": {
+          "died": 1,
+          "ended": 5,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1023
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "reached": 1017,
+        "ended_here": 7,
+        "ends": {
+          "died": 1,
+          "ended": 6,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1017
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "reached": 1010,
+        "ended_here": 33,
+        "ends": {
+          "died": 2,
+          "ended": 31,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1010
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "reached": 977,
+        "ended_here": 36,
+        "ends": {
+          "died": 22,
+          "ended": 14,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 22
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 977
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "reached": 941,
+        "ended_here": 44,
+        "ends": {
+          "died": 17,
+          "ended": 27,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 17
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 941
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "reached": 897,
+        "ended_here": 77,
+        "ends": {
+          "died": 56,
+          "ended": 21,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 56
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 897
+          }
+        ]
+      },
+      {
+        "step": 13,
+        "reached": 820,
+        "ended_here": 35,
+        "ends": {
+          "died": 12,
+          "ended": 23,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 820
+          }
+        ]
+      },
+      {
+        "step": 14,
+        "reached": 785,
+        "ended_here": 91,
+        "ends": {
+          "died": 51,
+          "ended": 40,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 51
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 785
+          }
+        ]
+      },
+      {
+        "step": 15,
+        "reached": 694,
+        "ended_here": 47,
+        "ends": {
+          "died": 28,
+          "ended": 19,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 28
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 694
+          }
+        ]
+      },
+      {
+        "step": 16,
+        "reached": 647,
+        "ended_here": 92,
+        "ends": {
+          "died": 55,
+          "ended": 37,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 55
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 647
+          }
+        ]
+      },
+      {
+        "step": 17,
+        "reached": 555,
+        "ended_here": 62,
+        "ends": {
+          "died": 35,
+          "ended": 27,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 35
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 555
+          }
+        ]
+      },
+      {
+        "step": 18,
+        "reached": 493,
+        "ended_here": 46,
+        "ends": {
+          "died": 24,
+          "ended": 22,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 24
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 493
+          }
+        ]
+      },
+      {
+        "step": 19,
+        "reached": 447,
+        "ended_here": 56,
+        "ends": {
+          "died": 31,
+          "ended": 25,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 31
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 447
+          }
+        ]
+      },
+      {
+        "step": 20,
+        "reached": 391,
+        "ended_here": 63,
+        "ends": {
+          "died": 36,
+          "ended": 27,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 36
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 391
+          }
+        ]
+      },
+      {
+        "step": 21,
+        "reached": 328,
+        "ended_here": 37,
+        "ends": {
+          "died": 23,
+          "ended": 14,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 23
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 328
+          }
+        ]
+      },
+      {
+        "step": 22,
+        "reached": 291,
+        "ended_here": 36,
+        "ends": {
+          "died": 21,
+          "ended": 15,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 21
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 291
+          }
+        ]
+      },
+      {
+        "step": 23,
+        "reached": 255,
+        "ended_here": 28,
+        "ends": {
+          "died": 24,
+          "ended": 4,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 24
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 255
+          }
+        ]
+      },
+      {
+        "step": 24,
+        "reached": 227,
+        "ended_here": 37,
+        "ends": {
+          "died": 27,
+          "ended": 10,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 27
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 227
+          }
+        ]
+      },
+      {
+        "step": 25,
+        "reached": 190,
+        "ended_here": 33,
+        "ends": {
+          "died": 23,
+          "ended": 10,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 23
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 190
+          }
+        ]
+      },
+      {
+        "step": 26,
+        "reached": 157,
+        "ended_here": 21,
+        "ends": {
+          "died": 16,
+          "ended": 5,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 16
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 157
+          }
+        ]
+      },
+      {
+        "step": 27,
+        "reached": 136,
+        "ended_here": 23,
+        "ends": {
+          "died": 13,
+          "ended": 10,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 136
+          }
+        ]
+      },
+      {
+        "step": 28,
+        "reached": 113,
+        "ended_here": 9,
+        "ends": {
+          "died": 8,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 8
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 113
+          }
+        ]
+      },
+      {
+        "step": 29,
+        "reached": 104,
+        "ended_here": 12,
+        "ends": {
+          "died": 8,
+          "ended": 4,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 8
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 104
+          }
+        ]
+      },
+      {
+        "step": 30,
+        "reached": 92,
+        "ended_here": 10,
+        "ends": {
+          "died": 9,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 92
+          }
+        ]
+      },
+      {
+        "step": 31,
+        "reached": 82,
+        "ended_here": 15,
+        "ends": {
+          "died": 7,
+          "ended": 8,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 82
+          }
+        ]
+      },
+      {
+        "step": 32,
+        "reached": 67,
+        "ended_here": 10,
+        "ends": {
+          "died": 9,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 67
+          }
+        ]
+      },
+      {
+        "step": 33,
+        "reached": 57,
+        "ended_here": 10,
+        "ends": {
+          "died": 6,
+          "ended": 4,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 57
+          }
+        ]
+      },
+      {
+        "step": 34,
+        "reached": 47,
+        "ended_here": 7,
+        "ends": {
+          "died": 5,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 5
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 47
+          }
+        ]
+      },
+      {
+        "step": 35,
+        "reached": 40,
+        "ended_here": 7,
+        "ends": {
+          "died": 5,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 5
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 40
+          }
+        ]
+      },
+      {
+        "step": 36,
+        "reached": 33,
+        "ended_here": 5,
+        "ends": {
+          "died": 3,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 33
+          }
+        ]
+      },
+      {
+        "step": 37,
+        "reached": 28,
+        "ended_here": 4,
+        "ends": {
+          "died": 4,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 28
+          }
+        ]
+      },
+      {
+        "step": 38,
+        "reached": 24,
+        "ended_here": 4,
+        "ends": {
+          "died": 3,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "step": 39,
+        "reached": 20,
+        "ended_here": 4,
+        "ends": {
+          "died": 3,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 20
+          }
+        ]
+      },
+      {
+        "step": 40,
+        "reached": 16,
+        "ended_here": 2,
+        "ends": {
+          "died": 2,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "step": 41,
+        "reached": 14,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 14
+          }
+        ]
+      },
+      {
+        "step": 42,
+        "reached": 13,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "step": 43,
+        "reached": 12,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 44,
+        "reached": 12,
+        "ended_here": 3,
+        "ends": {
+          "died": 3,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 45,
+        "reached": 9,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "step": 46,
+        "reached": 9,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "step": 47,
+        "reached": 8,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "step": 48,
+        "reached": 7,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 49,
+        "reached": 7,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 50,
+        "reached": 7,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 51,
+        "reached": 7,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 52,
+        "reached": 7,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 53,
+        "reached": 7,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 54,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 55,
+        "reached": 6,
+        "ended_here": 2,
+        "ends": {
+          "died": 1,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 56,
+        "reached": 4,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 57,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 58,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 59,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 60,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 61,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 62,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 63,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 64,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 65,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 66,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 67,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 68,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 69,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 70,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 71,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 72,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 73,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 74,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 75,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 76,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 77,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 78,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 79,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 80,
+        "reached": 3,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 81,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 82,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 83,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 84,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 85,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 86,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 87,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 88,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 89,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 90,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 91,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 92,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 93,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 94,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 95,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 96,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 97,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 98,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 99,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 100,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 101,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 102,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 103,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 104,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 105,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 106,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 107,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 108,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 109,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 110,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 111,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 112,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 113,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 114,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 115,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 116,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 117,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 118,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 119,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 120,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 121,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 122,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 123,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 124,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 125,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 126,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 127,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 128,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 129,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 130,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 131,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 132,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 133,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 134,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 135,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 136,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 137,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 138,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 139,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 140,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 141,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 142,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 143,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 144,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 145,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 146,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 147,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 148,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 149,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 150,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 151,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 152,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 153,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 154,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 155,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 156,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 157,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 158,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 159,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 160,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 161,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 162,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 163,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 164,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 165,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 166,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 167,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 168,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 169,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 170,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 171,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 172,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 173,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 174,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 175,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 176,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 177,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 178,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 179,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 180,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 181,
+        "reached": 2,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 182,
+        "reached": 1,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 183,
+        "reached": 1,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 184,
+        "reached": 1,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ]
+      },
+      {
+        "step": 185,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 186,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 187,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 188,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 189,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 190,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 191,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 192,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 193,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 194,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 195,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 196,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 197,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      },
+      {
+        "step": 198,
+        "reached": 0,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": []
+      }
+    ],
+    "b": [
+      {
+        "step": 1,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 4,
+        "reached": 1034,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 5,
+        "reached": 1034,
+        "ended_here": 1,
+        "ends": {
+          "died": 0,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1034
+          }
+        ]
+      },
+      {
+        "step": 6,
+        "reached": 1033,
+        "ended_here": 11,
+        "ends": {
+          "died": 0,
+          "ended": 11,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1033
+          }
+        ]
+      },
+      {
+        "step": 7,
+        "reached": 1022,
+        "ended_here": 3,
+        "ends": {
+          "died": 0,
+          "ended": 3,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1022
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "reached": 1019,
+        "ended_here": 7,
+        "ends": {
+          "died": 1,
+          "ended": 6,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1019
+          }
+        ]
+      },
+      {
+        "step": 9,
+        "reached": 1012,
+        "ended_here": 41,
+        "ends": {
+          "died": 2,
+          "ended": 39,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1012
+          }
+        ]
+      },
+      {
+        "step": 10,
+        "reached": 971,
+        "ended_here": 29,
+        "ends": {
+          "died": 12,
+          "ended": 17,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 971
+          }
+        ]
+      },
+      {
+        "step": 11,
+        "reached": 942,
+        "ended_here": 38,
+        "ends": {
+          "died": 22,
+          "ended": 16,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 22
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 942
+          }
+        ]
+      },
+      {
+        "step": 12,
+        "reached": 904,
+        "ended_here": 92,
+        "ends": {
+          "died": 63,
+          "ended": 29,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 63
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 904
+          }
+        ]
+      },
+      {
+        "step": 13,
+        "reached": 812,
+        "ended_here": 31,
+        "ends": {
+          "died": 12,
+          "ended": 19,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 812
+          }
+        ]
+      },
+      {
+        "step": 14,
+        "reached": 781,
+        "ended_here": 96,
+        "ends": {
+          "died": 47,
+          "ended": 49,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 47
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 781
+          }
+        ]
+      },
+      {
+        "step": 15,
+        "reached": 685,
+        "ended_here": 43,
+        "ends": {
+          "died": 21,
+          "ended": 22,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 21
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 685
+          }
+        ]
+      },
+      {
+        "step": 16,
+        "reached": 642,
+        "ended_here": 58,
+        "ends": {
+          "died": 38,
+          "ended": 20,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 38
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 642
+          }
+        ]
+      },
+      {
+        "step": 17,
+        "reached": 584,
+        "ended_here": 72,
+        "ends": {
+          "died": 35,
+          "ended": 37,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 35
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 584
+          }
+        ]
+      },
+      {
+        "step": 18,
+        "reached": 512,
+        "ended_here": 55,
+        "ends": {
+          "died": 31,
+          "ended": 24,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 31
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 512
+          }
+        ]
+      },
+      {
+        "step": 19,
+        "reached": 457,
+        "ended_here": 65,
+        "ends": {
+          "died": 36,
+          "ended": 29,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 36
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 457
+          }
+        ]
+      },
+      {
+        "step": 20,
+        "reached": 392,
+        "ended_here": 63,
+        "ends": {
+          "died": 40,
+          "ended": 23,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 40
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 392
+          }
+        ]
+      },
+      {
+        "step": 21,
+        "reached": 329,
+        "ended_here": 41,
+        "ends": {
+          "died": 30,
+          "ended": 11,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 30
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 329
+          }
+        ]
+      },
+      {
+        "step": 22,
+        "reached": 288,
+        "ended_here": 46,
+        "ends": {
+          "died": 30,
+          "ended": 16,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 30
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 288
+          }
+        ]
+      },
+      {
+        "step": 23,
+        "reached": 242,
+        "ended_here": 29,
+        "ends": {
+          "died": 21,
+          "ended": 8,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 21
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 242
+          }
+        ]
+      },
+      {
+        "step": 24,
+        "reached": 213,
+        "ended_here": 38,
+        "ends": {
+          "died": 30,
+          "ended": 8,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 30
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 213
+          }
+        ]
+      },
+      {
+        "step": 25,
+        "reached": 175,
+        "ended_here": 33,
+        "ends": {
+          "died": 22,
+          "ended": 11,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 22
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 175
+          }
+        ]
+      },
+      {
+        "step": 26,
+        "reached": 142,
+        "ended_here": 18,
+        "ends": {
+          "died": 12,
+          "ended": 6,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 142
+          }
+        ]
+      },
+      {
+        "step": 27,
+        "reached": 124,
+        "ended_here": 26,
+        "ends": {
+          "died": 19,
+          "ended": 7,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 19
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 124
+          }
+        ]
+      },
+      {
+        "step": 28,
+        "reached": 98,
+        "ended_here": 12,
+        "ends": {
+          "died": 9,
+          "ended": 3,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 98
+          }
+        ]
+      },
+      {
+        "step": 29,
+        "reached": 86,
+        "ended_here": 14,
+        "ends": {
+          "died": 10,
+          "ended": 4,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 86
+          }
+        ]
+      },
+      {
+        "step": 30,
+        "reached": 72,
+        "ended_here": 10,
+        "ends": {
+          "died": 6,
+          "ended": 4,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 72
+          }
+        ]
+      },
+      {
+        "step": 31,
+        "reached": 62,
+        "ended_here": 8,
+        "ends": {
+          "died": 6,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 62
+          }
+        ]
+      },
+      {
+        "step": 32,
+        "reached": 54,
+        "ended_here": 3,
+        "ends": {
+          "died": 3,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 54
+          }
+        ]
+      },
+      {
+        "step": 33,
+        "reached": 51,
+        "ended_here": 4,
+        "ends": {
+          "died": 3,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 51
+          }
+        ]
+      },
+      {
+        "step": 34,
+        "reached": 47,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 47
+          }
+        ]
+      },
+      {
+        "step": 35,
+        "reached": 46,
+        "ended_here": 4,
+        "ends": {
+          "died": 4,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 46
+          }
+        ]
+      },
+      {
+        "step": 36,
+        "reached": 42,
+        "ended_here": 3,
+        "ends": {
+          "died": 2,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 42
+          }
+        ]
+      },
+      {
+        "step": 37,
+        "reached": 39,
+        "ended_here": 7,
+        "ends": {
+          "died": 6,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 39
+          }
+        ]
+      },
+      {
+        "step": 38,
+        "reached": 32,
+        "ended_here": 3,
+        "ends": {
+          "died": 1,
+          "ended": 2,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 32
+          }
+        ]
+      },
+      {
+        "step": 39,
+        "reached": 29,
+        "ended_here": 2,
+        "ends": {
+          "died": 2,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 29
+          }
+        ]
+      },
+      {
+        "step": 40,
+        "reached": 27,
+        "ended_here": 3,
+        "ends": {
+          "died": 3,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 27
+          }
+        ]
+      },
+      {
+        "step": 41,
+        "reached": 24,
+        "ended_here": 1,
+        "ends": {
+          "died": 0,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 24
+          }
+        ]
+      },
+      {
+        "step": 42,
+        "reached": 23,
+        "ended_here": 2,
+        "ends": {
+          "died": 1,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 23
+          }
+        ]
+      },
+      {
+        "step": 43,
+        "reached": 21,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 21
+          }
+        ]
+      },
+      {
+        "step": 44,
+        "reached": 21,
+        "ended_here": 2,
+        "ends": {
+          "died": 2,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 21
+          }
+        ]
+      },
+      {
+        "step": 45,
+        "reached": 19,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 19
+          }
+        ]
+      },
+      {
+        "step": 46,
+        "reached": 18,
+        "ended_here": 2,
+        "ends": {
+          "died": 2,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 18
+          }
+        ]
+      },
+      {
+        "step": 47,
+        "reached": 16,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 16
+          }
+        ]
+      },
+      {
+        "step": 48,
+        "reached": 15,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "step": 49,
+        "reached": 15,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 15
+          }
+        ]
+      },
+      {
+        "step": 50,
+        "reached": 14,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 14
+          }
+        ]
+      },
+      {
+        "step": 51,
+        "reached": 13,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "step": 52,
+        "reached": 13,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "step": 53,
+        "reached": 13,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "step": 54,
+        "reached": 13,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 13
+          }
+        ]
+      },
+      {
+        "step": 55,
+        "reached": 12,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 56,
+        "reached": 12,
+        "ended_here": 1,
+        "ends": {
+          "died": 0,
+          "ended": 1,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 12
+          }
+        ]
+      },
+      {
+        "step": 57,
+        "reached": 11,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "step": 58,
+        "reached": 11,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 11
+          }
+        ]
+      },
+      {
+        "step": 59,
+        "reached": 10,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "step": 60,
+        "reached": 10,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "step": 61,
+        "reached": 10,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "step": 62,
+        "reached": 10,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "step": 63,
+        "reached": 10,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 10
+          }
+        ]
+      },
+      {
+        "step": 64,
+        "reached": 9,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 9
+          }
+        ]
+      },
+      {
+        "step": 65,
+        "reached": 8,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 8
+          }
+        ]
+      },
+      {
+        "step": 66,
+        "reached": 7,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 7
+          }
+        ]
+      },
+      {
+        "step": 67,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 68,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 69,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 70,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 71,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 72,
+        "reached": 6,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 73,
+        "reached": 6,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 6
+          }
+        ]
+      },
+      {
+        "step": 74,
+        "reached": 5,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 5
+          }
+        ]
+      },
+      {
+        "step": 75,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 76,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 77,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 78,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 79,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 80,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 81,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 82,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 83,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 84,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 85,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 86,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 87,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 88,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 89,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 90,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 91,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 92,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 93,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 94,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 95,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 96,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 97,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 98,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 99,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 100,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 101,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 102,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 103,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 104,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 105,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 106,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 107,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 108,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 109,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 110,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 111,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 112,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 113,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 114,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 115,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 116,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 117,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 118,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 119,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 120,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 121,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 122,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 123,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 124,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 125,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 126,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 127,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 128,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 129,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 130,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 131,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 132,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 133,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 134,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 135,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 136,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 137,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 138,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 139,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 140,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 141,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 142,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 143,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 144,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 145,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 146,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 147,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 148,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 149,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 150,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 151,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 152,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 153,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 154,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 155,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 156,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 157,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 158,
+        "reached": 4,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 159,
+        "reached": 4,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 4
+          }
+        ]
+      },
+      {
+        "step": 160,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 161,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 162,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 163,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 164,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 165,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 166,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 167,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 168,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 169,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 170,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 171,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 172,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 173,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 174,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 175,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 176,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 177,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 178,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 179,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 180,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 181,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 182,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 183,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 184,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 185,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 186,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 187,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 188,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 189,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 190,
+        "reached": 3,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 191,
+        "reached": 3,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 3
+          }
+        ]
+      },
+      {
+        "step": 192,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 193,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 194,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 195,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 196,
+        "reached": 2,
+        "ended_here": 0,
+        "ends": {
+          "died": 0,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 197,
+        "reached": 2,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "step": 198,
+        "reached": 1,
+        "ended_here": 1,
+        "ends": {
+          "died": 1,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ],
+        "labels": [
+          {
+            "label": "llm",
+            "count": 1
+          }
+        ]
+      }
+    ]
+  },
+  "cannot_say": [
+    "The step index is where the run stopped, not why. A run that died at a tool step may have gone wrong three steps earlier.",
+    "Capped runs are censored at their last recorded step. If they would have died soon after, the curve is optimistic by that much. A run that timed out ends where it stopped, counted beside the kinds and not as a death; the header counts both.",
+    "Excluded rows are not on the curve; the header counts them by reason.",
+    "On one run, this is a description. Only a comparison of two stored runs on the same cells says whether anything moved, and only within what it could not have detected."
+  ],
+  "failure_taxonomy_diff": {
+    "taxonomy_sha256": {
+      "a": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba",
+      "b": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba"
+    },
+    "same_rules": true,
+    "tries": {
+      "a": 1034,
+      "b": 1034
+    },
+    "kinds": [
+      {
+        "failure_kind": "step_limit",
+        "a": 2,
+        "b": 4
+      },
+      {
+        "failure_kind": "unclassified_error",
+        "a": 601,
+        "b": 597
+      }
+    ],
+    "signals": [
+      {
+        "signal": "over_budget",
+        "a": 2,
+        "b": 4
+      }
+    ],
+    "labels_without_kind": [
+      {
+        "label": "too_many_errors",
+        "a": 2,
+        "b": 1
+      },
+      {
+        "label": "unsolved",
+        "a": 599,
+        "b": 596
+      }
+    ]
+  },
+  "next": "poisson-trace fix-check \"tau2-airline 2026-09-17 b\" \"tau2-airline 2026-09-17 c\" --store runs --event unsolved --event max_steps --event too_many_errors --inputs all"
+}
