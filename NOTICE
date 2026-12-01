@@ -1,0 +1,169 @@
+trace-launch-study
+Copyright (c) 2026 Taylor Kolasinski / Poisson Labs
+
+The scripts, the documents and the stored runs in this repository are distributed under
+the MIT license; see LICENSE. The stored runs carry text from one third-party benchmark,
+the problem ids of another, and replies from two third-party models, listed below. No
+third-party code is included.
+
+--------------------------------------------------------------------------------
+τ²-bench (tau2-bench), Sierra Research
+https://github.com/sierra-research/tau2-bench
+Pinned at commit 2174a603f6d014ef94473ffa95957f6ce27100db
+License: MIT
+License file: https://github.com/sierra-research/tau2-bench/blob/2174a603f6d014ef94473ffa95957f6ce27100db/LICENSE
+
+What is here from it. The run runs/20260917T142935Z-10b3 ran τ²-bench's airline domain
+with its stock agent and its user simulator, and recorded the content of its model calls.
+So the files under runs/20260917T142935Z-10b3/episodes/ contain text that τ²-bench
+wrote: the airline policy, the user simulator's guidelines, the task instructions given to
+the simulated customer, the tool definitions, and tool results read from its airline
+database. The customers, their names, their user ids and their @example.com addresses are
+τ²-bench's synthetic data. No τ²-bench source code is included.
+
+τ²-bench publishes one license file, which covers its code and the data in its
+repository. No separate terms for the airline data were found at the pinned commit. The
+license, as that file gives it:
+
+MIT License
+
+Copyright (c) 2025 Sierra Research
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Citations, as τ²-bench's README gives them
+(https://github.com/sierra-research/tau2-bench/blob/2174a603f6d014ef94473ffa95957f6ce27100db/README.md):
+
+@misc{barres2025tau2,
+      title={$\tau^2$-Bench: Evaluating Conversational Agents in a Dual-Control Environment},
+      author={Victor Barres and Honghua Dong and Soham Ray and Xujie Si and Karthik Narasimhan},
+      year={2025},
+      eprint={2506.07982},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2506.07982},
+}
+
+@misc{yao2024tau,
+      title={$\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains},
+      author={Shunyu Yao and Noah Shinn and Pedram Razavi and Karthik Narasimhan},
+      year={2024},
+      eprint={2406.12045},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2406.12045},
+}
+
+--------------------------------------------------------------------------------
+HumanEval, OpenAI
+https://github.com/openai/human-eval
+Read at commit b9453e8f1865df0a0057a1383767caa400acfbcf
+License: MIT
+License file: https://github.com/openai/human-eval/blob/b9453e8f1865df0a0057a1383767caa400acfbcf/LICENSE
+
+What is here from it. The two runs runs/20260905T185407Z-0313 and
+runs/20260905T195009Z-18ac ran HumanEval's 164 problems. They did not record the content
+of their model calls: each stored episode holds the problem's id (for example
+"HumanEval/15"), the temperature, the outcome, token counts and whether each submission
+passed. No problem text, test, prompt or solution from HumanEval is in this repository.
+
+The license, as that file gives it:
+
+The MIT License
+
+Copyright (c) OpenAI (https://openai.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Citation, as HumanEval's README gives it
+(https://github.com/openai/human-eval/blob/b9453e8f1865df0a0057a1383767caa400acfbcf/README.md):
+
+@article{chen2021codex,
+  title={Evaluating Large Language Models Trained on Code},
+  author={Mark Chen and Jerry Tworek and Heewoo Jun and Qiming Yuan and Henrique Ponde de Oliveira Pinto and Jared Kaplan and Harri Edwards and Yuri Burda and Nicholas Joseph and Greg Brockman and Alex Ray and Raul Puri and Gretchen Krueger and Michael Petrov and Heidy Khlaaf and Girish Sastry and Pamela Mishkin and Brooke Chan and Scott Gray and Nick Ryder and Mikhail Pavlov and Alethea Power and Lukasz Kaiser and Mohammad Bavarian and Clemens Winter and Philippe Tillet and Felipe Petroski Such and Dave Cummings and Matthias Plappert and Fotios Chantzis and Elizabeth Barnes and Ariel Herbert-Voss and William Hebgen Guss and Alex Nichol and Alex Paino and Nikolas Tezak and Jie Tang and Igor Babuschkin and Suchir Balaji and Shantanu Jain and William Saunders and Christopher Hesse and Andrew N. Carr and Jan Leike and Josh Achiam and Vedant Misra and Evan Morikawa and Alec Radford and Matthew Knight and Miles Brundage and Mira Murati and Katie Mayer and Peter Welinder and Bob McGrew and Dario Amodei and Sam McCandlish and Ilya Sutskever and Wojciech Zaremba},
+  year={2021},
+  eprint={2107.03374},
+  archivePrefix={arXiv},
+  primaryClass={cs.LG}
+}
+
+--------------------------------------------------------------------------------
+Model replies: OpenAI gpt-4.1-mini-2025-04-14 and gpt-4o-mini-2024-07-18
+https://openai.com/policies/services-agreement/
+
+What is here from them. The τ²-bench run called gpt-4.1-mini-2025-04-14 for both the
+agent and the user simulator, and its stored episodes contain every request sent and
+every reply received. The HumanEval runs called gpt-4o-mini-2024-07-18 and stored no
+request or reply text. Both keep the identifiers the API returned for each reply (a
+response id and a backend fingerprint). No model weights are included.
+
+The OpenAI Services Agreement, as published at the address above (marked "Updated:
+December 1, 2025" when read on 2026-12-01), says of content sent to and received from
+the API:
+
+  "As between Customer and OpenAI, to the extent permitted by applicable law, Customer:
+  (a) retains all ownership rights in Input; and (b) owns all Output. OpenAI hereby
+  assigns to Customer all OpenAI’s right, title, and interest, if any, in and to Output."
+
+That is the public text of the agreement. The terms on the account that made these calls
+were not separately reviewed for this notice.
+
+--------------------------------------------------------------------------------
+Sets read from other repositories, not copied here
+
+scripts/fetch_public.py downloads two sets into public/ (not tracked) and checks them by
+sha256. They stay under their own repositories' terms:
+
+- the τ²-bench R.1 pair, from https://github.com/poisson-labs/same-run-twice at commit
+  f50f7a098b5ac699a47c8f2920b264f04583e8a3 (MIT; its NOTICE lists τ²-bench and OpenAI's
+  gpt-4.1-mini as above);
+- the Tasks calibration card's episodes, from https://github.com/poisson-labs/tasks at commit
+  befe30add77ec3992e15cb76c455888654ad348a, calibration/gpt-5-nano-2025-08-07/episodes.jsonl
+  (MIT).
+
+--------------------------------------------------------------------------------
+Libraries the scripts import
+
+Installed from PyPI by requirements.txt. None of their code is in this repository.
+
+poisson-prove 0.5.0    MIT           https://github.com/poisson-labs/prove/blob/v0.5.0/LICENSE
+poisson-trace 0.2.0    MIT           https://github.com/poisson-labs/trace/blob/v0.2.0/LICENSE
+numpy 2.4.6            BSD-3-Clause  https://github.com/numpy/numpy/blob/v2.4.6/LICENSE.txt
+pandas 3.1.2           BSD-3-Clause  https://github.com/pandas-dev/pandas/blob/v3.1.2/LICENSE
+pyarrow 26.0.1         Apache-2.0    https://github.com/apache/arrow/blob/apache-arrow-26.0.1/LICENSE.txt
+scipy 1.17.1           BSD-3-Clause  https://github.com/scipy/scipy/blob/v1.17.1/LICENSE.txt
+
+Each of these distributions also bundles third-party components under further terms,
+which its own license file lists.

@@ -1,0 +1,27 @@
+{
+ "label": "golden pilot HumanEval: A vs A'",
+ "store": "runs",
+ "a": "20260905T185407Z-0313",
+ "candidate": "20260905T195009Z-18ac",
+ "events": [
+  "crashed",
+  "failed_assertion"
+ ],
+ "rows_a": 10496,
+ "rows_candidate": 10496,
+ "replicates": 32,
+ "failing_inputs_in_a": 1338,
+ "deaths_in_candidate": 1387,
+ "fixed_on_one_rerun": 153,
+ "fixed_on_one_rerun_share": 0.11434977578475336,
+ "fixed_on_one_rerun_wilson95": [
+  0.09839075081603182,
+  0.13251689988333865
+ ],
+ "fixed_within_three_reruns": 373,
+ "fixed_within_three_reruns_share": 0.2787742899850523,
+ "fixed_within_three_reruns_wilson95": [
+  0.2554076496899783,
+  0.30340759179648236
+ ]
+}

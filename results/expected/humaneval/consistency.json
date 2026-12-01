@@ -1,0 +1,136 @@
+{
+ "label": "golden pilot HumanEval: A vs A'",
+ "store": "runs",
+ "a": "20260905T185407Z-0313",
+ "candidate": "20260905T195009Z-18ac",
+ "events": [
+  "crashed",
+  "failed_assertion"
+ ],
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "unit": "cell"
+ },
+ "naive_json_checked": "out/humaneval/naive.json",
+ "overall": {
+  "episodes": 20992,
+  "failures": 2725,
+  "p": 0.12981135670731708,
+  "C": 0.8075025484199796,
+  "kappa": 0.7787865274227959,
+  "failing_inputs_in_a": 1338,
+  "fixed_on_one_rerun": 153,
+  "fixed_on_one_rerun_share": 0.11434977578475336,
+  "fixed_within_three_reruns": 373,
+  "fixed_within_three_reruns_share": 0.2787742899850523,
+  "cells": 328,
+  "cells_always_fail": 20,
+  "cells_never_fail": 250,
+  "cells_mixed": 58,
+  "share_of_failures_in_always_failing_cells": 0.46972477064220186,
+  "task_clustered_95": {
+   "p": [
+    0.09789086318597562,
+    0.16277629573170732
+   ],
+   "C": [
+    0.7478852081297213,
+    0.8583100668506795
+   ],
+   "kappa": [
+    0.7141403756363177,
+    0.834193050313075
+   ],
+   "fixed_on_one_rerun_share": [
+    0.07602646980653592,
+    0.16069827682158055
+   ],
+   "fixed_within_three_reruns_share": [
+    0.1965109473605263,
+    0.37175021712801987
+   ]
+  }
+ },
+ "group_key": "temperature",
+ "groups": {
+  "0.0": {
+   "episodes": 10496,
+   "failures": 1368,
+   "p": 0.13033536585365854,
+   "C": 0.9039032767102942,
+   "kappa": 0.8895014014407591,
+   "failing_inputs_in_a": 674,
+   "fixed_on_one_rerun": 59,
+   "fixed_on_one_rerun_share": 0.08753709198813056,
+   "fixed_within_three_reruns": 89,
+   "fixed_within_three_reruns_share": 0.13204747774480713,
+   "cells": 164,
+   "cells_always_fail": 14,
+   "cells_never_fail": 136,
+   "cells_mixed": 14,
+   "share_of_failures_in_always_failing_cells": 0.6549707602339181,
+   "task_clustered_95": {
+    "p": [
+     0.08600419207317073,
+     0.17998046874999996
+    ],
+    "C": [
+     0.8327836641360629,
+     0.9546582341390883
+    ],
+    "kappa": [
+     0.8130989894535372,
+     0.9474200147091487
+    ],
+    "fixed_on_one_rerun_share": [
+     0.03571283862005094,
+     0.16072213899091434
+    ],
+    "fixed_within_three_reruns_share": [
+     0.05564998528192539,
+     0.23939725323557173
+    ]
+   }
+  },
+  "0.7": {
+   "episodes": 10496,
+   "failures": 1357,
+   "p": 0.1292873475609756,
+   "C": 0.710320384601888,
+   "kappa": 0.6673074468521081,
+   "failing_inputs_in_a": 664,
+   "fixed_on_one_rerun": 94,
+   "fixed_on_one_rerun_share": 0.14156626506024098,
+   "fixed_within_three_reruns": 284,
+   "fixed_within_three_reruns_share": 0.42771084337349397,
+   "cells": 164,
+   "cells_always_fail": 6,
+   "cells_never_fail": 114,
+   "cells_mixed": 44,
+   "share_of_failures_in_always_failing_cells": 0.2829771554900516,
+   "task_clustered_95": {
+    "p": [
+     0.0888838605182927,
+     0.17197741996951216
+    ],
+    "C": [
+     0.6143225836643137,
+     0.7901362761269262
+    ],
+    "kappa": [
+     0.5659364724166558,
+     0.7555423394922787
+    ],
+    "fixed_on_one_rerun_share": [
+     0.09531474531190033,
+     0.2062151333287867
+    ],
+    "fixed_within_three_reruns_share": [
+     0.30314397330115983,
+     0.5727250410926472
+    ]
+   }
+  }
+ }
+}

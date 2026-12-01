@@ -1,0 +1,21 @@
+# Every package the scripts import, and what those packages need, at exact versions.
+# Taken from a clean install of the pins in pyproject.toml on Python 3.11 (checked on 3.11 and 3.12).
+# The rerun test also needs pytest==9.2.0; the lint check, ruff==0.17.6.
+linkify-it-py==2.2.0
+markdown-it-py==4.3.0
+mdit-py-plugins==0.7.0
+mdurl==0.1.2
+numpy==2.4.6
+pandas==3.1.2
+platformdirs==4.14.9
+poisson-prove==0.5.0
+poisson-trace==0.2.0
+pyarrow==26.0.1
+Pygments==2.21.0
+python-dateutil==4.0.0
+rich==15.0.0
+scipy==1.17.1
+textual==8.2.8
+threadpoolctl==3.8.0
+typing_extensions==4.16.0
+tzdata==2026.6

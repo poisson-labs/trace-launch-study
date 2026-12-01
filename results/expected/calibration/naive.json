@@ -1,0 +1,29 @@
+{
+ "label": "calibration card v2: attempts 0-1 vs 2-4",
+ "store": "runs",
+ "a": "card-attempts0-1",
+ "candidate": "card-attempts2-4",
+ "events": [
+  "collateral_mutation",
+  "malformed_call",
+  "overshoot",
+  "wrong_state"
+ ],
+ "rows_a": 1680,
+ "rows_candidate": 2520,
+ "replicates": 3,
+ "failing_inputs_in_a": 479,
+ "deaths_in_candidate": 893,
+ "fixed_on_one_rerun": 158,
+ "fixed_on_one_rerun_share": 0.3298538622129436,
+ "fixed_on_one_rerun_wilson95": [
+  0.2892492720241301,
+  0.37316579817788265
+ ],
+ "fixed_within_three_reruns": 214,
+ "fixed_within_three_reruns_share": 0.44676409185803756,
+ "fixed_within_three_reruns_wilson95": [
+  0.40284107374860695,
+  0.49153419361521294
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "label": "tau2 R.1: R vs R'",
+ "store": "public/same-run-twice/runs",
+ "a": "20260915T210140Z-4847",
+ "candidate": "20260915T211148Z-965d",
+ "events": [
+  "unsolved"
+ ],
+ "rows_a": 200,
+ "rows_candidate": 200,
+ "replicates": 4,
+ "failing_inputs_in_a": 110,
+ "deaths_in_candidate": 112,
+ "fixed_on_one_rerun": 21,
+ "fixed_on_one_rerun_share": 0.19090909090909092,
+ "fixed_on_one_rerun_wilson95": [
+  0.12839407688902438,
+  0.274283992522362
+ ],
+ "fixed_within_three_reruns": 45,
+ "fixed_within_three_reruns_share": 0.4090909090909091,
+ "fixed_within_three_reruns_wilson95": [
+  0.3217897462910376,
+  0.5025273329476055
+ ]
+}
