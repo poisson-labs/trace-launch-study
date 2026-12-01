@@ -65,7 +65,8 @@ def test_rerun_reproduces_the_committed_outputs_and_the_post() -> None:
 
 
 def test_no_local_paths_in_text_files() -> None:
-    pattern = re.compile(r"/Users/|/home/|C:\\\\Users")
+    # Built from parts so that this file does not match itself.
+    pattern = re.compile("|".join(["/" + "Users/", "/" + "home/", "C:" + r"\\" + "Users"]))
     skip = {".git", ".venv", "runs", "public", "out"}
     hits = []
     for p in ROOT.rglob("*"):
