@@ -92,10 +92,55 @@ temperature 0.0, and 12 of 32 and 32 of 32 at 0.7. Trace's `compare`, a pooled t
 whole distribution of failure times, reads *no significant difference* (p = 0.109) and could
 not have seen a change that small. The runs are kept here as they were stored, drift included.
 
+### HumanEval: the same pair as a control, checked with Prove
+
+The two HumanEval runs are also a control: the same agent, run twice with nothing changed, on
+328 conditions (a condition is one problem at one temperature). What Prove's check on them
+shows:
+
+> We ran one code agent twice, 56 minutes apart, on the same 164 HumanEval problems at two temperatures, 32 times each, with identical seeds and nothing changed on our side. Prove's paired comparison flagged 1 of the 328 conditions as failing more often in the second run: HumanEval/129 at temperature 0.7, which failed its tests 12 of 32 times, then 32 of 32. The same problem at temperature 0.0 went from 20 of 32 to 32 of 32, short of the flag. The other 163 problems showed no flagged change. The runs record that this problem changed, not why.
+
+The command, from the repository root, with `poisson-prove==0.5.0` installed and no options:
+
+```console
+POISSON_PROVE_STORE=runs poisson-prove diff 20260905T185407Z-0313 20260905T195009Z-18ac
+```
+
+Its first line:
+
+```text
+higher  failed_assertion: 0 lower, 1 higher · crashed: 0 lower, 0 higher (paired test on shared seeds)
+```
+
+What that counts: an event is a run ending in a failed test (`failed_assertion`) or a crash
+(`crashed`), each tested as its own event; the unit is a condition; the test is Prove's default
+for runs that share seeds, the paired test (McNemar), with each condition flagged by
+Benjamini-Hochberg at 0.05 over the 656 tests (the family-wise count, Holm, is the same 1). The
+full output is [`results/expected/humaneval-control/prove-diff.txt`](results/expected/humaneval-control/prove-diff.txt);
+the same command with `--plain --full`, which prints every condition's row and changes nothing
+in the test, is [`prove-diff-full.txt`](results/expected/humaneval-control/prove-diff-full.txt)
+beside it. `scripts/control.sh` writes both.
+
+**Trace's fix-check on the same pair is a different method, and not the count above.**
+`poisson-trace fix-check --inputs all` (Trace 0.2.0) reads the repeats of each input as
+separate draws, not as pairs matched by seed, and tests each input with Fisher's exact test,
+Benjamini-Hochberg at 0.05 over the 328 inputs. That unpaired reading has 2 of 328 inputs stand
+out: `HumanEval/129` at temperature 0.0 and at 0.7. Its report and JSON are
+[`fix-check.md`](results/expected/humaneval-control/fix-check.md) and
+[`fix-check.json`](results/expected/humaneval-control/fix-check.json); `scripts/control.sh`
+writes them too. The two methods agree on which problem moved; they differ on whether its
+temperature 0.0 condition clears the flag, because the paired test uses the shared seeds and the
+unpaired one does not.
+
+Section 2 of `PREREGISTRATION-REAL-DATA.md` keeps, as it was pre-registered, what had been read
+of this pair before it was written: one earlier test over all the conditions together. That is
+a different statistic from a count of conditions; the count above is the one Prove's command
+shows.
+
 ## Reproduce it
 
 From a fresh clone, with Python 3.11 or 3.12, git, bash and network access (to fetch the
-two public sets). No API key, no model call, about 30 seconds.
+two public sets). No API key, no model call, about a minute on a laptop.
 
 ```console
 git clone https://github.com/poisson-labs/trace-launch-study.git
@@ -108,6 +153,7 @@ python -m pip install -r requirements.txt
 python scripts/fetch_public.py
 bash scripts/rerun.sh
 python scripts/check_numbers.py
+bash scripts/control.sh
 ```
 
 `scripts/fetch_public.py` prints:
@@ -117,8 +163,8 @@ tau2 R.1 pair: 402 files match, public/same-run-twice/runs
 calibration card v2: sha256 matches, public/calibration/episodes.jsonl
 ```
 
-`scripts/rerun.sh` writes `out/`, which equals `results/expected/` file for file
-(`diff -r out results/expected` prints nothing). `scripts/check_numbers.py` prints one line per
+`scripts/rerun.sh` and `scripts/control.sh` write `out/`, which equals `results/expected/`
+file for file (`diff -r out results/expected` prints nothing). `scripts/check_numbers.py` prints one line per
 number in the post (35 in all) beside the rerun's value, marks the four differences above as
 explained, and ends:
 
@@ -126,8 +172,10 @@ explained, and ends:
 35 numbers checked; 0 unexpected
 ```
 
-The test does all of this in one command, plus a check of the stored runs' checksums and a scan
-for local paths:
+The tests do all of this in one command, plus a check of the stored runs' checksums and a scan
+for local paths. `tests/test_control.py` makes a fresh virtualenv of its own, installs
+`poisson-prove==0.5.0` and `poisson-trace==0.2.0` from PyPI into it, runs `scripts/control.sh`
+and compares every file with `results/expected/humaneval-control/` byte for byte:
 
 ```console
 python -m pip install pytest==9.2.0
@@ -147,10 +195,11 @@ scipy 1.17.1.
 | `scripts/rerun.sh` | the pre-registered commands for the four sets, in order (from the runner that was used then; edits below) |
 | `scripts/fetch_public.py` | fetches the R.1 pair and the calibration card from their public homes and checks them by sha256 |
 | `scripts/check_numbers.py` | the post's real-data numbers beside the rerun's |
+| `scripts/control.sh` | the HumanEval pair as a control: Prove's paired comparison and Trace's fix-check |
 | `results/expected/` | the rerun's output with the packages above |
 | `PREREGISTRATION.md` | the launch study's pre-registration, committed before any run (2026-09-28) |
 | `PREREGISTRATION-REAL-DATA.md` | the real-data pre-registration, committed before any real-data outcome was computed (2026-09-28) |
-| `tests/test_rerun.py` | the rerun test |
+| `tests/test_rerun.py`, `tests/test_control.py` | the rerun test; the control's test, from a fresh virtualenv |
 
 The stored runs were written by Prove's pre-release, whose package was named `proofload`; that
 name stays in the runs' manifests and trace schema (`proofload.trace/1`) and in the

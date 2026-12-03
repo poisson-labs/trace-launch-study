@@ -1,0 +1,5112 @@
+{
+  "schema": "poisson-trace.fix-check/2",
+  "verdict": "different",
+  "sentence": "the new version failed slightly more often",
+  "prove": {
+    "version": "0.5.0",
+    "store": "runs"
+  },
+  "runs": {
+    "old": {
+      "run_id": "20260905T185407Z-0313",
+      "run_name": "golden-pilot 2026-09-05 a",
+      "target_id": "golden-pilot/gpt-4o-mini-2024-07-18@v0",
+      "status": "complete",
+      "created_at": "2026-09-05T18:54:08.373078Z",
+      "declared_repeats": 32,
+      "tally": {
+        "rows": 10496,
+        "with_outcome": 10496,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      }
+    },
+    "new": {
+      "run_id": "20260905T195009Z-18ac",
+      "run_name": "golden-pilot 2026-09-05 b",
+      "target_id": "golden-pilot/gpt-4o-mini-2024-07-18@v0",
+      "status": "complete",
+      "created_at": "2026-09-05T19:50:10.199374Z",
+      "declared_repeats": 32,
+      "tally": {
+        "rows": 10496,
+        "with_outcome": 10496,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      }
+    }
+  },
+  "gap_seconds": 3361.826296,
+  "events": [
+    "crashed",
+    "failed_assertion"
+  ],
+  "inputs": {
+    "rule": "all",
+    "failing_from": null,
+    "min_failures": null,
+    "selected": 328,
+    "compared": 328,
+    "informative": 58,
+    "left_out": {
+      "not re-run on the old version": 0,
+      "not re-run on the new version": 0,
+      "no outcome on the old version": 0,
+      "no outcome on the new version": 0
+    }
+  },
+  "rows": {
+    "old": {
+      "runs": 10496,
+      "failed": 1338,
+      "timed_out": 0,
+      "no_outcome": 0,
+      "short": 0,
+      "mixed": 54
+    },
+    "new": {
+      "runs": 10496,
+      "failed": 1387,
+      "timed_out": 0,
+      "no_outcome": 0,
+      "short": 0,
+      "mixed": 48
+    }
+  },
+  "control": {
+    "old_did_not_fail_share": 0.8725228658536586,
+    "new_did_not_fail_share": 0.8678544207317074
+  },
+  "test": {
+    "name": "exact conditional Cochran-Mantel-Haenszel",
+    "observed_new": 1387,
+    "expected_new": 1362.5,
+    "variance": 131.13888888888889,
+    "weight": 5248.0,
+    "p": 0.036024443218811854,
+    "alpha": 0.05
+  },
+  "difference": {
+    "points": 0.004668445121951219,
+    "lo": 0.0003781128495231971,
+    "hi": 0.009262845332501324,
+    "variance": 4.824162345936377e-06,
+    "interval": "stratified Miettinen-Nurminen score interval, Mantel-Haenszel weights"
+  },
+  "by_input": {
+    "moved": 47,
+    "p": 0.12723872761272387,
+    "method": "monte carlo",
+    "draws": 100000,
+    "seed": 0
+  },
+  "consistency": {
+    "failure_share": 0.12981135670731708,
+    "fails_again": 0.8075025484199796,
+    "kappa": 0.7787865274227959,
+    "within": 0.024988355352303523,
+    "pooled": 0.11296036837712276
+  },
+  "limits": {
+    "drop": 0.006436271456051041,
+    "rise": 0.006574733067328946,
+    "power": 0.8,
+    "max_mde": 0.05
+  },
+  "direction": "failed more in new",
+  "guidance": null,
+  "changes": {
+    "tested": 328,
+    "flagged": 2,
+    "alpha": 0.05,
+    "lone_threshold": 0.0001524390243902439,
+    "smallest_attainable_p": 1.0913312529929468e-18,
+    "together": 1,
+    "lone_flip_repeats": 9,
+    "rows": [
+      {
+        "config_hash": "fe2c643f373bab33",
+        "config": {
+          "task_id": "HumanEval/129",
+          "temperature": 0.7
+        },
+        "failed_a": 12,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.625,
+        "p": 2.3016921082521846e-08,
+        "q": 7.5495501150671656e-06,
+        "flag": "failed more in B"
+      },
+      {
+        "config_hash": "7d676417805380a3",
+        "config": {
+          "task_id": "HumanEval/129",
+          "temperature": 0.0
+        },
+        "failed_a": 20,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.375,
+        "p": 0.00013750187513008642,
+        "q": 0.022550307521334172,
+        "flag": "failed more in B"
+      },
+      {
+        "config_hash": "04572541d616905f",
+        "config": {
+          "task_id": "HumanEval/64",
+          "temperature": 0.7
+        },
+        "failed_a": 4,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.125,
+        "p": 0.1131928181108509,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "34759a4cae54b7a8",
+        "config": {
+          "task_id": "HumanEval/91",
+          "temperature": 0.7
+        },
+        "failed_a": 28,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.125,
+        "p": 0.1131928181108509,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f585477315e9d758",
+        "config": {
+          "task_id": "HumanEval/22",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 4,
+        "runs_b": 32,
+        "change": 0.125,
+        "p": 0.1131928181108509,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3c4699a832556a0c",
+        "config": {
+          "task_id": "HumanEval/75",
+          "temperature": 0.7
+        },
+        "failed_a": 19,
+        "runs_a": 32,
+        "failed_b": 12,
+        "runs_b": 32,
+        "change": -0.21875,
+        "p": 0.1328397417509016,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "695d78bc21560747",
+        "config": {
+          "task_id": "HumanEval/137",
+          "temperature": 0.7
+        },
+        "failed_a": 14,
+        "runs_a": 32,
+        "failed_b": 8,
+        "runs_b": 32,
+        "change": -0.1875,
+        "p": 0.1876911247846042,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3a75e7d584b7f26f",
+        "config": {
+          "task_id": "HumanEval/83",
+          "temperature": 0.0
+        },
+        "failed_a": 27,
+        "runs_a": 32,
+        "failed_b": 31,
+        "runs_b": 32,
+        "change": 0.125,
+        "p": 0.1960729832360841,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f0f632cea0a4a1c9",
+        "config": {
+          "task_id": "HumanEval/142",
+          "temperature": 0.0
+        },
+        "failed_a": 11,
+        "runs_a": 32,
+        "failed_b": 17,
+        "runs_b": 32,
+        "change": 0.1875,
+        "p": 0.2074109378338151,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6a6b7e11393883b0",
+        "config": {
+          "task_id": "HumanEval/32",
+          "temperature": 0.7
+        },
+        "failed_a": 23,
+        "runs_a": 32,
+        "failed_b": 28,
+        "runs_b": 32,
+        "change": 0.15625,
+        "p": 0.21316883510342854,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "95578b3fa66cfbf9",
+        "config": {
+          "task_id": "HumanEval/75",
+          "temperature": 0.0
+        },
+        "failed_a": 12,
+        "runs_a": 32,
+        "failed_b": 7,
+        "runs_b": 32,
+        "change": -0.15625,
+        "p": 0.27370335693313136,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "825debe2451b9a80",
+        "config": {
+          "task_id": "HumanEval/100",
+          "temperature": 0.0
+        },
+        "failed_a": 8,
+        "runs_a": 32,
+        "failed_b": 13,
+        "runs_b": 32,
+        "change": 0.15625,
+        "p": 0.2869087504434381,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "447fde04068c1908",
+        "config": {
+          "task_id": "HumanEval/120",
+          "temperature": 0.0
+        },
+        "failed_a": 21,
+        "runs_a": 32,
+        "failed_b": 16,
+        "runs_b": 32,
+        "change": -0.15625,
+        "p": 0.3113921821216946,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d9a440138c4653ad",
+        "config": {
+          "task_id": "HumanEval/76",
+          "temperature": 0.7
+        },
+        "failed_a": 9,
+        "runs_a": 32,
+        "failed_b": 5,
+        "runs_b": 32,
+        "change": -0.125,
+        "p": 0.3649202651702697,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "936dff070bd8114c",
+        "config": {
+          "task_id": "HumanEval/134",
+          "temperature": 0.7
+        },
+        "failed_a": 22,
+        "runs_a": 32,
+        "failed_b": 26,
+        "runs_b": 32,
+        "change": 0.125,
+        "p": 0.38703261640858083,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a14c1433ce91b415",
+        "config": {
+          "task_id": "HumanEval/100",
+          "temperature": 0.7
+        },
+        "failed_a": 10,
+        "runs_a": 32,
+        "failed_b": 14,
+        "runs_b": 32,
+        "change": 0.125,
+        "p": 0.4389694607398476,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "904e0ad0147c18b0",
+        "config": {
+          "task_id": "HumanEval/76",
+          "temperature": 0.0
+        },
+        "failed_a": 6,
+        "runs_a": 32,
+        "failed_b": 3,
+        "runs_b": 32,
+        "change": -0.09375,
+        "p": 0.47412292888375424,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "99489506571fe28b",
+        "config": {
+          "task_id": "HumanEval/93",
+          "temperature": 0.7
+        },
+        "failed_a": 26,
+        "runs_a": 32,
+        "failed_b": 29,
+        "runs_b": 32,
+        "change": 0.09375,
+        "p": 0.47412292888375424,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "5e6c806d60cf9d41",
+        "config": {
+          "task_id": "HumanEval/5",
+          "temperature": 0.0
+        },
+        "failed_a": 30,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.49206349206349204,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6915063a7470ec6a",
+        "config": {
+          "task_id": "HumanEval/89",
+          "temperature": 0.0
+        },
+        "failed_a": 8,
+        "runs_a": 32,
+        "failed_b": 11,
+        "runs_b": 32,
+        "change": 0.09375,
+        "p": 0.5849733468189322,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "48321e2a77c810c1",
+        "config": {
+          "task_id": "HumanEval/83",
+          "temperature": 0.7
+        },
+        "failed_a": 20,
+        "runs_a": 32,
+        "failed_b": 23,
+        "runs_b": 32,
+        "change": 0.09375,
+        "p": 0.5950345990172612,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a5a51d95bb0938f6",
+        "config": {
+          "task_id": "HumanEval/77",
+          "temperature": 0.7
+        },
+        "failed_a": 21,
+        "runs_a": 32,
+        "failed_b": 18,
+        "runs_b": 32,
+        "change": -0.09375,
+        "p": 0.6088432495198141,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "94712997cec4fc3c",
+        "config": {
+          "task_id": "HumanEval/91",
+          "temperature": 0.0
+        },
+        "failed_a": 29,
+        "runs_a": 32,
+        "failed_b": 31,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.6128024980483997,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dd4f59a8d4e6c210",
+        "config": {
+          "task_id": "HumanEval/109",
+          "temperature": 0.7
+        },
+        "failed_a": 3,
+        "runs_a": 32,
+        "failed_b": 1,
+        "runs_b": 32,
+        "change": -0.0625,
+        "p": 0.6128024980483997,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "561290506025acea",
+        "config": {
+          "task_id": "HumanEval/102",
+          "temperature": 0.7
+        },
+        "failed_a": 2,
+        "runs_a": 32,
+        "failed_b": 4,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.6718665237698302,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "03187c8ec46efb24",
+        "config": {
+          "task_id": "HumanEval/101",
+          "temperature": 0.7
+        },
+        "failed_a": 5,
+        "runs_a": 32,
+        "failed_b": 3,
+        "runs_b": 32,
+        "change": -0.0625,
+        "p": 0.7078460716020857,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "def7dcba53084d2e",
+        "config": {
+          "task_id": "HumanEval/159",
+          "temperature": 0.7
+        },
+        "failed_a": 3,
+        "runs_a": 32,
+        "failed_b": 5,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.7078460716020857,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0ac621fde9ab5d2a",
+        "config": {
+          "task_id": "HumanEval/99",
+          "temperature": 0.7
+        },
+        "failed_a": 27,
+        "runs_a": 32,
+        "failed_b": 25,
+        "runs_b": 32,
+        "change": -0.0625,
+        "p": 0.7499603359975586,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6e91e1d8bd3717ab",
+        "config": {
+          "task_id": "HumanEval/119",
+          "temperature": 0.7
+        },
+        "failed_a": 5,
+        "runs_a": 32,
+        "failed_b": 7,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.7499603359975586,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3ba3dfcd16c3f28f",
+        "config": {
+          "task_id": "HumanEval/10",
+          "temperature": 0.7
+        },
+        "failed_a": 23,
+        "runs_a": 32,
+        "failed_b": 25,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.7735342178849437,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "398c59c804cbd916",
+        "config": {
+          "task_id": "HumanEval/89",
+          "temperature": 0.7
+        },
+        "failed_a": 12,
+        "runs_a": 32,
+        "failed_b": 14,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.7994067946255456,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "79b5289da0406ad6",
+        "config": {
+          "task_id": "HumanEval/108",
+          "temperature": 0.7
+        },
+        "failed_a": 14,
+        "runs_a": 32,
+        "failed_b": 16,
+        "runs_b": 32,
+        "change": 0.0625,
+        "p": 0.8024782052053553,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "003b6c202d73f228",
+        "config": {
+          "task_id": "HumanEval/152",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "00deb653ba98635f",
+        "config": {
+          "task_id": "HumanEval/73",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "01f450e3f9e9fdc5",
+        "config": {
+          "task_id": "HumanEval/51",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "03e390494bdb655f",
+        "config": {
+          "task_id": "HumanEval/152",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "03f1251f7983d26e",
+        "config": {
+          "task_id": "HumanEval/121",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "040487597d501b00",
+        "config": {
+          "task_id": "HumanEval/47",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0500ab0481d0e42f",
+        "config": {
+          "task_id": "HumanEval/72",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "05c0b08a8c1045ab",
+        "config": {
+          "task_id": "HumanEval/117",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "05e2ed78a89df2d1",
+        "config": {
+          "task_id": "HumanEval/9",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "088b3c36b26a821b",
+        "config": {
+          "task_id": "HumanEval/139",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "08ccfb05b7b1fb8c",
+        "config": {
+          "task_id": "HumanEval/55",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "08fc0f4d2c1672cc",
+        "config": {
+          "task_id": "HumanEval/160",
+          "temperature": 0.7
+        },
+        "failed_a": 4,
+        "runs_a": 32,
+        "failed_b": 4,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0ae8c2c786abbed4",
+        "config": {
+          "task_id": "HumanEval/126",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0b7b8146653a7e97",
+        "config": {
+          "task_id": "HumanEval/34",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0baa861e61b65c33",
+        "config": {
+          "task_id": "HumanEval/48",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0bc9ca05fcc2a997",
+        "config": {
+          "task_id": "HumanEval/96",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0c6b4aba9fa4f23e",
+        "config": {
+          "task_id": "HumanEval/87",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0c7509b5bba047f5",
+        "config": {
+          "task_id": "HumanEval/25",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0cd5139a0838f998",
+        "config": {
+          "task_id": "HumanEval/143",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0dc54e6760332679",
+        "config": {
+          "task_id": "HumanEval/115",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0eecbe6c75c3befa",
+        "config": {
+          "task_id": "HumanEval/18",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "0efc54b860fdb8d8",
+        "config": {
+          "task_id": "HumanEval/21",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "10430c07c45a8674",
+        "config": {
+          "task_id": "HumanEval/153",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "115542df10cb9381",
+        "config": {
+          "task_id": "HumanEval/148",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "122e991bc4ce929a",
+        "config": {
+          "task_id": "HumanEval/24",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "14fd14c0c9fdf024",
+        "config": {
+          "task_id": "HumanEval/50",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "170b36efd77b67cf",
+        "config": {
+          "task_id": "HumanEval/150",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "17385b613de72d10",
+        "config": {
+          "task_id": "HumanEval/104",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1769eb12b519e8e6",
+        "config": {
+          "task_id": "HumanEval/48",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "195a4c46becc8c01",
+        "config": {
+          "task_id": "HumanEval/92",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1a58ec5ad2ec8d79",
+        "config": {
+          "task_id": "HumanEval/144",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1a5c56f9041c3fc0",
+        "config": {
+          "task_id": "HumanEval/151",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1a85bda21df4dcff",
+        "config": {
+          "task_id": "HumanEval/110",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1aaf48d691b5d0db",
+        "config": {
+          "task_id": "HumanEval/150",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1ad2ad2a90a7f67e",
+        "config": {
+          "task_id": "HumanEval/162",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1df99edd01a74a18",
+        "config": {
+          "task_id": "HumanEval/1",
+          "temperature": 0.7
+        },
+        "failed_a": 2,
+        "runs_a": 32,
+        "failed_b": 2,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1ed1e38c5203650a",
+        "config": {
+          "task_id": "HumanEval/115",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1ef75313ea62732d",
+        "config": {
+          "task_id": "HumanEval/65",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1f04f7661552e868",
+        "config": {
+          "task_id": "HumanEval/34",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1fefe0c2feb79fea",
+        "config": {
+          "task_id": "HumanEval/21",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "1ff35fd63b191075",
+        "config": {
+          "task_id": "HumanEval/71",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "209a618c39ead8d1",
+        "config": {
+          "task_id": "HumanEval/153",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "20f2b00ee3defa4d",
+        "config": {
+          "task_id": "HumanEval/65",
+          "temperature": 0.7
+        },
+        "failed_a": 30,
+        "runs_a": 32,
+        "failed_b": 30,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "214a662e76330e8c",
+        "config": {
+          "task_id": "HumanEval/131",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "215bee0cef0591ac",
+        "config": {
+          "task_id": "HumanEval/16",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "21b3bef0352b164a",
+        "config": {
+          "task_id": "HumanEval/123",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "21c31e0efad3fe48",
+        "config": {
+          "task_id": "HumanEval/0",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "224bffcad5e7af3d",
+        "config": {
+          "task_id": "HumanEval/31",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "23e84d9aeced3e72",
+        "config": {
+          "task_id": "HumanEval/36",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "25912fa544a5800a",
+        "config": {
+          "task_id": "HumanEval/119",
+          "temperature": 0.0
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 1,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "25e7608e2971f035",
+        "config": {
+          "task_id": "HumanEval/103",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2714f1b09d21d218",
+        "config": {
+          "task_id": "HumanEval/94",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "27a81e8cd3850168",
+        "config": {
+          "task_id": "HumanEval/39",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2819a37082fd659a",
+        "config": {
+          "task_id": "HumanEval/155",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "283e00571e2ec27e",
+        "config": {
+          "task_id": "HumanEval/123",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "28ae0940d03809d1",
+        "config": {
+          "task_id": "HumanEval/15",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "29813ea14d379982",
+        "config": {
+          "task_id": "HumanEval/52",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2a19cf68068b6f50",
+        "config": {
+          "task_id": "HumanEval/59",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2d8d16790eb2e21d",
+        "config": {
+          "task_id": "HumanEval/95",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2ddb902b56021910",
+        "config": {
+          "task_id": "HumanEval/88",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2e931eb05a73c4c0",
+        "config": {
+          "task_id": "HumanEval/59",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2eb6a55d43c5dd64",
+        "config": {
+          "task_id": "HumanEval/122",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "2ffff8723055027d",
+        "config": {
+          "task_id": "HumanEval/7",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "30b3707ff6cf4221",
+        "config": {
+          "task_id": "HumanEval/107",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "318d320b9f335711",
+        "config": {
+          "task_id": "HumanEval/50",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "319dab43c7358f3c",
+        "config": {
+          "task_id": "HumanEval/146",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "331e68b96da37644",
+        "config": {
+          "task_id": "HumanEval/163",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3386a247f7ad75a9",
+        "config": {
+          "task_id": "HumanEval/107",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "33aed83b33e6b66c",
+        "config": {
+          "task_id": "HumanEval/74",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3459eff37a4bce26",
+        "config": {
+          "task_id": "HumanEval/88",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "34a67226a87cc9f7",
+        "config": {
+          "task_id": "HumanEval/132",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "356ded32062e5c0b",
+        "config": {
+          "task_id": "HumanEval/122",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "394f485647a04a3f",
+        "config": {
+          "task_id": "HumanEval/141",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3951e92c9a48862b",
+        "config": {
+          "task_id": "HumanEval/19",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "39b786e195998aa9",
+        "config": {
+          "task_id": "HumanEval/124",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "39bd5addc03fda79",
+        "config": {
+          "task_id": "HumanEval/130",
+          "temperature": 0.7
+        },
+        "failed_a": 27,
+        "runs_a": 32,
+        "failed_b": 27,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3a22e80be2950856",
+        "config": {
+          "task_id": "HumanEval/80",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3a2a807bf6248248",
+        "config": {
+          "task_id": "HumanEval/60",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3ae8d5ca46e4573b",
+        "config": {
+          "task_id": "HumanEval/1",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3b787e3760ad8c48",
+        "config": {
+          "task_id": "HumanEval/80",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3b8a2eb6ca2d39fe",
+        "config": {
+          "task_id": "HumanEval/161",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3bda99ceabf0818d",
+        "config": {
+          "task_id": "HumanEval/40",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3c060822cc99bc35",
+        "config": {
+          "task_id": "HumanEval/112",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3d1c354aa8fb4a04",
+        "config": {
+          "task_id": "HumanEval/136",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3d5dbe2a5d58c00b",
+        "config": {
+          "task_id": "HumanEval/45",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3d7d735ec3bc510f",
+        "config": {
+          "task_id": "HumanEval/81",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3f26e20dbe8625a1",
+        "config": {
+          "task_id": "HumanEval/40",
+          "temperature": 0.7
+        },
+        "failed_a": 7,
+        "runs_a": 32,
+        "failed_b": 6,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3f50fc20bceddcbf",
+        "config": {
+          "task_id": "HumanEval/105",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3fc0d489a6e0945b",
+        "config": {
+          "task_id": "HumanEval/128",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "3ff8e0e15802c197",
+        "config": {
+          "task_id": "HumanEval/162",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "41d161fe4bdf5383",
+        "config": {
+          "task_id": "HumanEval/37",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 1,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "41f3bfc48f146bb7",
+        "config": {
+          "task_id": "HumanEval/58",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "435468f7719046cf",
+        "config": {
+          "task_id": "HumanEval/30",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "43ec21b26af46cbf",
+        "config": {
+          "task_id": "HumanEval/35",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "44503d0b726fb19d",
+        "config": {
+          "task_id": "HumanEval/151",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "4675a61dbe3faaa3",
+        "config": {
+          "task_id": "HumanEval/147",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "46a32592ebafb889",
+        "config": {
+          "task_id": "HumanEval/74",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "472bc93e239012aa",
+        "config": {
+          "task_id": "HumanEval/4",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "47f8b1185b27278f",
+        "config": {
+          "task_id": "HumanEval/90",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "493db6e03ba7fb26",
+        "config": {
+          "task_id": "HumanEval/71",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "4a26d303bb2cbe0b",
+        "config": {
+          "task_id": "HumanEval/117",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "4c9d6fca5474b1cc",
+        "config": {
+          "task_id": "HumanEval/131",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "4cf14aa21cb86c90",
+        "config": {
+          "task_id": "HumanEval/86",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "4e8c886b5b5b8cae",
+        "config": {
+          "task_id": "HumanEval/67",
+          "temperature": 0.0
+        },
+        "failed_a": 15,
+        "runs_a": 32,
+        "failed_b": 15,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "53ae66603692925f",
+        "config": {
+          "task_id": "HumanEval/134",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "554f3d2aaec2753e",
+        "config": {
+          "task_id": "HumanEval/63",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "566f9621e09b9e0c",
+        "config": {
+          "task_id": "HumanEval/54",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "56f54d7ab1314480",
+        "config": {
+          "task_id": "HumanEval/8",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "57301b76c9c1b583",
+        "config": {
+          "task_id": "HumanEval/84",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 1,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "57d7ec19e167be11",
+        "config": {
+          "task_id": "HumanEval/41",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "57dd2701d4398a98",
+        "config": {
+          "task_id": "HumanEval/30",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "583019d2b54670fd",
+        "config": {
+          "task_id": "HumanEval/12",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "5990e7e10a2659a9",
+        "config": {
+          "task_id": "HumanEval/86",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "5b2dbabc1682b344",
+        "config": {
+          "task_id": "HumanEval/69",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "5b8b3c7896be5cef",
+        "config": {
+          "task_id": "HumanEval/135",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "5c1e8f367cc49a3e",
+        "config": {
+          "task_id": "HumanEval/138",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "60853dc15bb509d3",
+        "config": {
+          "task_id": "HumanEval/87",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "61e3a280447951ed",
+        "config": {
+          "task_id": "HumanEval/63",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "62a936ac918a2c43",
+        "config": {
+          "task_id": "HumanEval/156",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "62cadcfefbcae438",
+        "config": {
+          "task_id": "HumanEval/43",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "644419ecb9d440be",
+        "config": {
+          "task_id": "HumanEval/11",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "64f4ec282d3853d5",
+        "config": {
+          "task_id": "HumanEval/78",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6635eeb9ac116e2b",
+        "config": {
+          "task_id": "HumanEval/14",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "671fd08c4a948317",
+        "config": {
+          "task_id": "HumanEval/141",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "674fd0be9aa6ae05",
+        "config": {
+          "task_id": "HumanEval/143",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "69256bb976818a0f",
+        "config": {
+          "task_id": "HumanEval/12",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "695b7961514cba7a",
+        "config": {
+          "task_id": "HumanEval/145",
+          "temperature": 0.7
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6a932c038b7709ae",
+        "config": {
+          "task_id": "HumanEval/163",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6d0165c3f769cf37",
+        "config": {
+          "task_id": "HumanEval/140",
+          "temperature": 0.7
+        },
+        "failed_a": 17,
+        "runs_a": 32,
+        "failed_b": 18,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "6ddc5fd2e451f4ac",
+        "config": {
+          "task_id": "HumanEval/97",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "703f68ced9090f81",
+        "config": {
+          "task_id": "HumanEval/105",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "70755b38c9151315",
+        "config": {
+          "task_id": "HumanEval/156",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "728de529f206f242",
+        "config": {
+          "task_id": "HumanEval/26",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "72c8c26f026cc3d8",
+        "config": {
+          "task_id": "HumanEval/113",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "72cd497bf4b85d65",
+        "config": {
+          "task_id": "HumanEval/84",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "72dd23a4d1c88053",
+        "config": {
+          "task_id": "HumanEval/85",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "72f4e1915da7a6b7",
+        "config": {
+          "task_id": "HumanEval/10",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "73e2fdfe652a0405",
+        "config": {
+          "task_id": "HumanEval/67",
+          "temperature": 0.7
+        },
+        "failed_a": 10,
+        "runs_a": 32,
+        "failed_b": 11,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "73f08021f20b2c58",
+        "config": {
+          "task_id": "HumanEval/45",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "749706976d2a2563",
+        "config": {
+          "task_id": "HumanEval/3",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "74ddae434d047911",
+        "config": {
+          "task_id": "HumanEval/118",
+          "temperature": 0.7
+        },
+        "failed_a": 8,
+        "runs_a": 32,
+        "failed_b": 7,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7614e090415b15e3",
+        "config": {
+          "task_id": "HumanEval/109",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "766569e1057976e7",
+        "config": {
+          "task_id": "HumanEval/18",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "770836e26198ab74",
+        "config": {
+          "task_id": "HumanEval/3",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "786b10943c2de7c9",
+        "config": {
+          "task_id": "HumanEval/38",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "799419192f98ce47",
+        "config": {
+          "task_id": "HumanEval/49",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "79d625cb6afd0d66",
+        "config": {
+          "task_id": "HumanEval/79",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7a38988906a4d7ee",
+        "config": {
+          "task_id": "HumanEval/0",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7abd6e4dcd25e26b",
+        "config": {
+          "task_id": "HumanEval/14",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7aec058ca999b58d",
+        "config": {
+          "task_id": "HumanEval/47",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7b18bafabddf92ee",
+        "config": {
+          "task_id": "HumanEval/158",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7bb0f7c7f2fd8657",
+        "config": {
+          "task_id": "HumanEval/44",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7c3be59891305917",
+        "config": {
+          "task_id": "HumanEval/68",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7c9695af651ae894",
+        "config": {
+          "task_id": "HumanEval/146",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7dcda342170249cf",
+        "config": {
+          "task_id": "HumanEval/44",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "7f08330271f343f7",
+        "config": {
+          "task_id": "HumanEval/82",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8010f87bd59cd1a5",
+        "config": {
+          "task_id": "HumanEval/97",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "80c8cd4a9b76449b",
+        "config": {
+          "task_id": "HumanEval/136",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "812b21a3438547ea",
+        "config": {
+          "task_id": "HumanEval/33",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8224857e47736be3",
+        "config": {
+          "task_id": "HumanEval/98",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "83609991daedf9f2",
+        "config": {
+          "task_id": "HumanEval/62",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "857e78b3846851a3",
+        "config": {
+          "task_id": "HumanEval/145",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "86493b0e7aac4912",
+        "config": {
+          "task_id": "HumanEval/8",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "885aad54e9472de9",
+        "config": {
+          "task_id": "HumanEval/28",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8a11e412201f606a",
+        "config": {
+          "task_id": "HumanEval/81",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8a997a21cc4a1f8b",
+        "config": {
+          "task_id": "HumanEval/110",
+          "temperature": 0.7
+        },
+        "failed_a": 11,
+        "runs_a": 32,
+        "failed_b": 11,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8adb111222c3d240",
+        "config": {
+          "task_id": "HumanEval/148",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8ae8b1d48e087539",
+        "config": {
+          "task_id": "HumanEval/111",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8b3b7a7f3443c9a5",
+        "config": {
+          "task_id": "HumanEval/104",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "8f2e2a707370ce00",
+        "config": {
+          "task_id": "HumanEval/11",
+          "temperature": 0.7
+        },
+        "failed_a": 2,
+        "runs_a": 32,
+        "failed_b": 3,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9081233437749d07",
+        "config": {
+          "task_id": "HumanEval/42",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "91b8f394986ffd0d",
+        "config": {
+          "task_id": "HumanEval/99",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "92517c7288eadb0c",
+        "config": {
+          "task_id": "HumanEval/26",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "936e537cd6f71ed7",
+        "config": {
+          "task_id": "HumanEval/112",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "94e2e8837cda81be",
+        "config": {
+          "task_id": "HumanEval/39",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "95e3510e2e1ff317",
+        "config": {
+          "task_id": "HumanEval/118",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9657805a5a493af6",
+        "config": {
+          "task_id": "HumanEval/103",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "96a1d2eae2b6b1f2",
+        "config": {
+          "task_id": "HumanEval/121",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "97cae0b73cdbbb66",
+        "config": {
+          "task_id": "HumanEval/61",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "98604879b3161bef",
+        "config": {
+          "task_id": "HumanEval/13",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9864ce32fc6d17fe",
+        "config": {
+          "task_id": "HumanEval/96",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9962f2c42fbbffb3",
+        "config": {
+          "task_id": "HumanEval/120",
+          "temperature": 0.7
+        },
+        "failed_a": 16,
+        "runs_a": 32,
+        "failed_b": 16,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "997ab0bf1bddbe12",
+        "config": {
+          "task_id": "HumanEval/127",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9a6a6df373f7931c",
+        "config": {
+          "task_id": "HumanEval/93",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 31,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9aee507a8ff7e21e",
+        "config": {
+          "task_id": "HumanEval/53",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9b413fea0b686b34",
+        "config": {
+          "task_id": "HumanEval/132",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9b96cd418a238c1b",
+        "config": {
+          "task_id": "HumanEval/52",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9c29be8725748061",
+        "config": {
+          "task_id": "HumanEval/114",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9f3f6a6bc12c69ae",
+        "config": {
+          "task_id": "HumanEval/149",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "9ff8f02b7e83cc38",
+        "config": {
+          "task_id": "HumanEval/144",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a01228321b1c4c94",
+        "config": {
+          "task_id": "HumanEval/142",
+          "temperature": 0.7
+        },
+        "failed_a": 12,
+        "runs_a": 32,
+        "failed_b": 13,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a079ae728b5fcb2c",
+        "config": {
+          "task_id": "HumanEval/57",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a10e1368e19bd314",
+        "config": {
+          "task_id": "HumanEval/138",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a15f99122a45a436",
+        "config": {
+          "task_id": "HumanEval/36",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a1be561d539743ed",
+        "config": {
+          "task_id": "HumanEval/82",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a36cfe30a6cc950c",
+        "config": {
+          "task_id": "HumanEval/161",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a48bb94bfbdb8a59",
+        "config": {
+          "task_id": "HumanEval/90",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a4f865e2f112546c",
+        "config": {
+          "task_id": "HumanEval/77",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a5b6ca9a905b8216",
+        "config": {
+          "task_id": "HumanEval/32",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "a891b04e0fa5b28c",
+        "config": {
+          "task_id": "HumanEval/33",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "aa3831b4094246d2",
+        "config": {
+          "task_id": "HumanEval/2",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "aa5967b16403d491",
+        "config": {
+          "task_id": "HumanEval/116",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "aa9ab0e231a2a3f9",
+        "config": {
+          "task_id": "HumanEval/29",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "ad5c45730457d6b3",
+        "config": {
+          "task_id": "HumanEval/158",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "adbd8087f911ce17",
+        "config": {
+          "task_id": "HumanEval/25",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "add9fb580873bd7b",
+        "config": {
+          "task_id": "HumanEval/17",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "ae207fc683aac50e",
+        "config": {
+          "task_id": "HumanEval/126",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "aebc6f481072275a",
+        "config": {
+          "task_id": "HumanEval/62",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "aebdc5d70a1f067e",
+        "config": {
+          "task_id": "HumanEval/125",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b154f5817ec894d8",
+        "config": {
+          "task_id": "HumanEval/70",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b292d6358d65ef7e",
+        "config": {
+          "task_id": "HumanEval/9",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b3e2c9382a1dae00",
+        "config": {
+          "task_id": "HumanEval/57",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b3eebdefa0366564",
+        "config": {
+          "task_id": "HumanEval/58",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b3f6c69e4291b09d",
+        "config": {
+          "task_id": "HumanEval/16",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b3f90715cfec659c",
+        "config": {
+          "task_id": "HumanEval/49",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b65cd529494bd5c9",
+        "config": {
+          "task_id": "HumanEval/41",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b6c7eb75b78cb988",
+        "config": {
+          "task_id": "HumanEval/35",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b6e921e58f934cfa",
+        "config": {
+          "task_id": "HumanEval/160",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b7c0ad62e7ab8478",
+        "config": {
+          "task_id": "HumanEval/106",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b7d288576eb728d0",
+        "config": {
+          "task_id": "HumanEval/135",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b7d989ca1e2d6b62",
+        "config": {
+          "task_id": "HumanEval/154",
+          "temperature": 0.7
+        },
+        "failed_a": 8,
+        "runs_a": 32,
+        "failed_b": 9,
+        "runs_b": 32,
+        "change": 0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b905154991db5a99",
+        "config": {
+          "task_id": "HumanEval/46",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b99417b8ef4dd995",
+        "config": {
+          "task_id": "HumanEval/127",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": -0.03125,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "b994b0f46102a59e",
+        "config": {
+          "task_id": "HumanEval/38",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "bacc1638ca1d95c2",
+        "config": {
+          "task_id": "HumanEval/114",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "bae39baa1c05cea7",
+        "config": {
+          "task_id": "HumanEval/27",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "bc13177b2630b8ae",
+        "config": {
+          "task_id": "HumanEval/7",
+          "temperature": 0.7
+        },
+        "failed_a": 1,
+        "runs_a": 32,
+        "failed_b": 1,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "bd3a67ca9f4f0f3d",
+        "config": {
+          "task_id": "HumanEval/154",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "be38e6607dc2070e",
+        "config": {
+          "task_id": "HumanEval/60",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "bed485ca23c61bb8",
+        "config": {
+          "task_id": "HumanEval/111",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c07357e912ff4fa1",
+        "config": {
+          "task_id": "HumanEval/46",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c1188f87890e0496",
+        "config": {
+          "task_id": "HumanEval/69",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c20ed15d05f288b9",
+        "config": {
+          "task_id": "HumanEval/4",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c441574caf53fc8d",
+        "config": {
+          "task_id": "HumanEval/54",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c4a690a1c9b886fb",
+        "config": {
+          "task_id": "HumanEval/37",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c6553d03bcc46da4",
+        "config": {
+          "task_id": "HumanEval/159",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c6d8374c8885645c",
+        "config": {
+          "task_id": "HumanEval/79",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c71de40cba0d7ee3",
+        "config": {
+          "task_id": "HumanEval/6",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c774140773d092f0",
+        "config": {
+          "task_id": "HumanEval/116",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "c9a1dd49f6fb7a9c",
+        "config": {
+          "task_id": "HumanEval/157",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "cbb85cdf9e913706",
+        "config": {
+          "task_id": "HumanEval/51",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "cc4f06d6eca9b7f4",
+        "config": {
+          "task_id": "HumanEval/66",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "cd4f6ecb005664c9",
+        "config": {
+          "task_id": "HumanEval/124",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "cd8d6d3dac252863",
+        "config": {
+          "task_id": "HumanEval/27",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "cde03bd3b78ac11c",
+        "config": {
+          "task_id": "HumanEval/130",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d12679a2ac08be01",
+        "config": {
+          "task_id": "HumanEval/22",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d1b1506638da6cd5",
+        "config": {
+          "task_id": "HumanEval/95",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d1fce5f477d8487c",
+        "config": {
+          "task_id": "HumanEval/72",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d2d405dbd2b4cdd6",
+        "config": {
+          "task_id": "HumanEval/20",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d3818a1d7b025fad",
+        "config": {
+          "task_id": "HumanEval/19",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d5c626490db3f15f",
+        "config": {
+          "task_id": "HumanEval/28",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d60ea19e1f131b6f",
+        "config": {
+          "task_id": "HumanEval/13",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "d6ff26e479322a06",
+        "config": {
+          "task_id": "HumanEval/113",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dafb4acc0560c1b3",
+        "config": {
+          "task_id": "HumanEval/20",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dc4251236e906ef4",
+        "config": {
+          "task_id": "HumanEval/24",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dce4ddebd33fff69",
+        "config": {
+          "task_id": "HumanEval/106",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dd57473797eec876",
+        "config": {
+          "task_id": "HumanEval/125",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "ddbc18501e060085",
+        "config": {
+          "task_id": "HumanEval/98",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "de215d167660c47e",
+        "config": {
+          "task_id": "HumanEval/139",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "decc7a0bdbbe16c6",
+        "config": {
+          "task_id": "HumanEval/55",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "dfdf5a7d166874b0",
+        "config": {
+          "task_id": "HumanEval/2",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e0212417e0471278",
+        "config": {
+          "task_id": "HumanEval/94",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e0c767fd4ab7fded",
+        "config": {
+          "task_id": "HumanEval/23",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e1b7b41820f4ccfe",
+        "config": {
+          "task_id": "HumanEval/17",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e26113e9e85510ce",
+        "config": {
+          "task_id": "HumanEval/149",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e33217aff9da6e67",
+        "config": {
+          "task_id": "HumanEval/56",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e3c7603f7f50610d",
+        "config": {
+          "task_id": "HumanEval/68",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e41c0d7b82af5e39",
+        "config": {
+          "task_id": "HumanEval/70",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e44e174bd60f1d47",
+        "config": {
+          "task_id": "HumanEval/78",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e4909277d9830170",
+        "config": {
+          "task_id": "HumanEval/5",
+          "temperature": 0.7
+        },
+        "failed_a": 10,
+        "runs_a": 32,
+        "failed_b": 10,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e5e4c3604f5550f3",
+        "config": {
+          "task_id": "HumanEval/101",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e65021102fc7f4ef",
+        "config": {
+          "task_id": "HumanEval/53",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "e9ca2c6b4d1b17dd",
+        "config": {
+          "task_id": "HumanEval/137",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "eb340d8a5b70b03d",
+        "config": {
+          "task_id": "HumanEval/61",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "eb617df6ad8e4bb5",
+        "config": {
+          "task_id": "HumanEval/43",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "edd92c13674340b6",
+        "config": {
+          "task_id": "HumanEval/42",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "eee22135791f2150",
+        "config": {
+          "task_id": "HumanEval/31",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "efbbe729868f5c5d",
+        "config": {
+          "task_id": "HumanEval/73",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f0f658cc30780e8e",
+        "config": {
+          "task_id": "HumanEval/128",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f160491ddd4173e4",
+        "config": {
+          "task_id": "HumanEval/15",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f2c080a20feafd9e",
+        "config": {
+          "task_id": "HumanEval/29",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f6c1a16d328b5eb0",
+        "config": {
+          "task_id": "HumanEval/85",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f76f0e49711195ce",
+        "config": {
+          "task_id": "HumanEval/140",
+          "temperature": 0.0
+        },
+        "failed_a": 32,
+        "runs_a": 32,
+        "failed_b": 32,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f7ba0378f897f2a9",
+        "config": {
+          "task_id": "HumanEval/147",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f7e9ee094713ff04",
+        "config": {
+          "task_id": "HumanEval/102",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "f80d8a33a682c14b",
+        "config": {
+          "task_id": "HumanEval/157",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "faa7ec2b9745de9d",
+        "config": {
+          "task_id": "HumanEval/64",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "faf37d8ed5aff494",
+        "config": {
+          "task_id": "HumanEval/92",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fbc135a1572af699",
+        "config": {
+          "task_id": "HumanEval/133",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fca3e0b5f9b2fd47",
+        "config": {
+          "task_id": "HumanEval/108",
+          "temperature": 0.0
+        },
+        "failed_a": 6,
+        "runs_a": 32,
+        "failed_b": 6,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fcaa327c25ec9b04",
+        "config": {
+          "task_id": "HumanEval/6",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fd1a00496cae0ced",
+        "config": {
+          "task_id": "HumanEval/133",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fd8547eec5c448a6",
+        "config": {
+          "task_id": "HumanEval/56",
+          "temperature": 0.7
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fd9ccece6c6393f4",
+        "config": {
+          "task_id": "HumanEval/66",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fdf43749c6eddffe",
+        "config": {
+          "task_id": "HumanEval/155",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      },
+      {
+        "config_hash": "fef587df13967b11",
+        "config": {
+          "task_id": "HumanEval/23",
+          "temperature": 0.0
+        },
+        "failed_a": 0,
+        "runs_a": 32,
+        "failed_b": 0,
+        "runs_b": 32,
+        "change": 0.0,
+        "p": 1.0,
+        "q": 1.0,
+        "flag": null
+      }
+    ],
+    "cannot_say": [
+      "A difference between two stored runs is a difference between the runs. The version, the provider and the hour changed together unless the two were run side by side, and this test cannot separate them.",
+      "Repeat runs of one input are read as separate draws and never as replays: a served model is not bit-identical on repeat, so nothing here matches a run of the old version to a run of the new by seed.",
+      "If repeat runs of one input are near copies of one another, the run-level test overstates its confidence. The by-input line does not depend on that.",
+      "Rows with no outcome are left out of both arms and counted in the header. A new version that times out where the old one failed does not show as a failure here.",
+      "Trace reads the runs it is given. If the inputs were chosen by the old arm's own outcomes, or the more favourable of several runs was handed over, the confidence printed does not hold.",
+      "The detection limit and the run counts are computed from these runs' own failure rates, which are estimates. They are a guide to the next design, not a promise about it."
+    ]
+  },
+  "cannot_say": [
+    "A difference between two stored runs is a difference between the runs. The version, the provider and the hour changed together unless the two were run side by side, and this test cannot separate them.",
+    "Repeat runs of one input are read as separate draws and never as replays: a served model is not bit-identical on repeat, so nothing here matches a run of the old version to a run of the new by seed.",
+    "If repeat runs of one input are near copies of one another, the run-level test overstates its confidence. The by-input line does not depend on that.",
+    "Rows with no outcome are left out of both arms and counted in the header. A new version that times out where the old one failed does not show as a failure here.",
+    "Trace reads the runs it is given. If the inputs were chosen by the old arm's own outcomes, or the more favourable of several runs was handed over, the confidence printed does not hold.",
+    "The detection limit and the run counts are computed from these runs' own failure rates, which are estimates. They are a guide to the next design, not a promise about it."
+  ],
+  "failure_taxonomy_diff": {
+    "taxonomy_sha256": {
+      "old": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba",
+      "new": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba"
+    },
+    "same_rules": true,
+    "tries": {
+      "old": 10496,
+      "new": 10496
+    },
+    "kinds": [
+      {
+        "failure_kind": "step_limit",
+        "old": 1,
+        "new": 0
+      },
+      {
+        "failure_kind": "unclassified_error",
+        "old": 1337,
+        "new": 1387
+      }
+    ],
+    "signals": [
+      {
+        "signal": "over_budget",
+        "old": 1,
+        "new": 0
+      }
+    ],
+    "labels_without_kind": [
+      {
+        "label": "crashed",
+        "old": 8,
+        "new": 11
+      },
+      {
+        "label": "failed_assertion",
+        "old": 1329,
+        "new": 1376
+      }
+    ]
+  },
+  "next": "poisson-trace fix-check --help"
+}
