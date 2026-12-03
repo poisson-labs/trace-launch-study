@@ -1,0 +1,7 @@
+# Version A: the failure rate of each of the three stages of every depth:d3 chain.
+# Synthetic. Fixed by the Trace Launch Study pre-registration, 2026-09-28. Locked by sha256.
+
+[stages]
+review = 0.10
+sample = 0.10
+measure = 0.10

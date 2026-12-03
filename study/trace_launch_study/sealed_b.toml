@@ -1,0 +1,8 @@
+# Version B: version A with one stage's failure rate doubled. Synthetic, planted by
+# construction. SEALED: opened after every run of the study has been compared.
+# Fixed by the Trace Launch Study pre-registration, 2026-09-28. Locked by sha256.
+
+[stages]
+review = 0.20
+sample = 0.10
+measure = 0.10
