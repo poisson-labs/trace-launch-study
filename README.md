@@ -1,12 +1,14 @@
-# Trace launch study: the real-data runs
+# Trace launch study: the runs
 
-The stored runs, the analysis scripts and the pre-registrations behind the real-data numbers
-of the post **[11% to 33%](https://poissonlabs.ai/research/trace-launch-study/)**.
+The stored runs, the analysis scripts and the pre-registrations behind every number of the post
+**[11% to 33%](https://poissonlabs.ai/research/trace-launch-study/)**: the four real sets and the
+synthetic study.
 
 The post asks how often re-running a failing input on an agent that nobody changed brings it
 back "fixed". On four real agents the answer was **11% to 33%** on one re-run and **28% to 45%**
-within three. This repository lets anyone recompute those numbers, and Poisson Trace's
-comparison on the same runs, from the stored runs with released packages from PyPI.
+within three; on a synthetic agent that fails by pure chance, **73%** and **98%**. This
+repository lets anyone recompute those numbers, and Poisson Trace's comparison on the same runs,
+from the stored runs with released packages from PyPI.
 
 ## What was measured
 
@@ -137,6 +139,91 @@ of this pair before it was written: one earlier test over all the conditions tog
 a different statistic from a count of conditions; the count above is the one Prove's command
 shows.
 
+## The synthetic study
+
+The synthetic half is where the answer is known. The workload is Poisson Tasks' scripted
+three-call chain (`review`, `sample`, `measure`, then a reply) with a scripted policy that fails
+each call independently at a fixed rate for its stage, with fresh randomness on every run; a
+failed call is made wrongly, the engine rejects it, and the episode ends `wrong_state`. Three
+arms on the same 50 tasks: **A**, every stage failing at 0.10; **A′**, A again with nothing
+changed under a fresh salt; and **B**, A with one stage's rate doubled to 0.20, the planted
+change. Which stage was drawn from the operating system's random source and sealed by digest
+before any run ([`PREREGISTRATION.md`](PREREGISTRATION.md), section 12); the seal was opened
+last, and names `review`. Two sizes, **small** (2 runs per task, 100 per arm) and **large** (40
+per task, 2,000 per arm), then 200 more A against A′ pairs at the large size, the null pairs.
+
+| What | Where |
+|---|---|
+| the six main runs (small and large A, A′, B), as stored | [`synthetic/runs/`](synthetic/runs), named in [`synthetic/run-ids.txt`](synthetic/run-ids.txt) |
+| the 400 runs of the 200 null pairs, as stored | [`synthetic/null-pairs/`](synthetic/null-pairs) |
+| which runs make each null pair, in the order they were run, with what the study's Trace printed for each | [`synthetic/null-pairs.jsonl`](synthetic/null-pairs.jsonl) |
+| sha256 of every file above | [`synthetic/SHA256SUMS`](synthetic/SHA256SUMS) (2,023 files, 161 MB; the largest 99 KB) |
+| the study's policy, its two locked rate files, its two sweeps and its scripts, byte for byte as they were run | [`study/`](study), with [`study/SHA256SUMS`](study/SHA256SUMS) |
+
+Every file under `study/` hashes to the digest filed with the pre-registration on 2026-09-28,
+the four locked files to section 12's. The runs were written by Prove's pre-release (package
+`proofload`), which `study/` imports; the analysis below reads them with released
+`poisson-prove` and `poisson-trace` and needs nothing from `study/` but the two rate files.
+
+### What reruns
+
+`scripts/synthetic.sh` runs, on the stored runs only: Trace's `compare` on the four pairs (small
+and large, A against A′ and A against B) with the arguments the study used (`--event
+wrong_state --by step --max-mde-hr 1.3 --at 1 --at 2 --at 3`); the re-run rule
+(`scripts/naive.py`) on the same four; the consistency measure (`scripts/consistency.py`) on
+the large unchanged pair; and Trace's `compare` on each of the 200 null pairs, in order
+(`scripts/null_pairs.py`, the command the study's `false_alarm.py` ran). It writes
+`out/synthetic/`, which equals `results/expected/synthetic/` byte for byte.
+`scripts/check_synthetic.py` prints each synthetic figure of the post beside the rerun's.
+
+Every figure reproduces except the detection limits:
+
+| Figure | Post | Rerun | Where |
+|---|---|---|---|
+| "fixed", one re-run, large A vs A′ (nothing changed) | 390 of 532 = 73.3% (69.8 – 76.9) | same | `naive/large-A-vs-A2.json`; interval: `consistency.json`, `task_clustered_95` |
+| within three, large A vs A′ | 523 of 532 = 98.3% | same | `naive/large-A-vs-A2.json` |
+| *p* · *C* · κ, large A vs A′ (the synthetic control row) | 0.264 · 0.267 · 0.005 | same | `consistency.json`, `overall` |
+| "fixed", large A vs B (the planted change) | 351 = 66.0%, within three 511 = 96.1% | same | `naive/large-A-vs-B.json` |
+| "fixed", small A vs A′ | 23 of 28 = 82%, within three 28 = 100% | same | `naive/small-A-vs-A2.json` |
+| "fixed", small A vs B | 12 of 28 = 43%, within three 20 = 71% | same | `naive/small-A-vs-B.json` |
+| Trace, large A vs A′ | *no significant difference*, p = 0.597 | same | `compare/large-A-vs-A2.json` |
+| Trace, large A vs B | *different*, p = 1.65e-09; per step `review` q = 1.67e-20, `measure` 0.422, `sample` 0.865 | same | `compare/large-A-vs-B.json`, `per_cause` |
+| deaths by step, large A · B | `review` 206 · 422, `sample` 180 · 157, `measure` 146 · 114 | same | `compare/large-A-vs-B.json`, `per_cause` |
+| the sealed stage, and the steps under q = 0.05 | `review`; `review` only | same; the sealed file's sha256 matches section 12 | `study/trace_launch_study/sealed_b.toml` |
+| Trace, small A vs A′ | *too small to tell*, p = 0.397 | same | `compare/small-A-vs-A2.json` |
+| Trace, small A vs B | *different*, p = 9.52e-04 | same | `compare/small-A-vs-B.json` |
+| null pairs called *different* | 11 of 200 = 5.5% (Wilson 95%: 3.1% to 9.6%) | same | `null-pairs-summary.json` |
+| null pairs *no significant difference* · *too small to tell* | 189 · 0 | same | `null-pairs-summary.json` |
+| the 200 p-values in twenty bins | 11, 8, 4, 18, 9, 12, 6, 13, 10, 10, 7, 16, 9, 2, 5, 6, 15, 15, 6, 18 | same | `null-pairs-summary.json` |
+| null pairs with some step's q below 0.05 | 12 of 200 = 6.0% | same | `null-pairs-summary.json` |
+
+The paths are under `results/expected/synthetic/`. "27.1% of episodes fail" in A is the design
+(1 − 0.9³ from `study/trace_launch_study/rates_a.toml`), not a count, and the script checks it
+as that. The post's run times (26 seconds, half an hour) are not rerun: the runs are read from
+the store, not run again.
+
+### The detection limits: the post's, and the released Trace's
+
+| Limit (hazard ratio) | Post | `poisson-trace` 0.2.0 | Schoenfeld on the rerun's deaths |
+|---|---|---|---|
+| large A vs A′ | 1.188 | 1.200 | 1.188 (1,055 deaths) |
+| large A vs B | 1.174 | 1.188 | 1.174 (1,225) |
+| small A vs A′ | 2.245 | 2.310 | 2.245 (48) |
+| large A vs B, step `review` | 1.251 | 1.276 | 1.251 (628) |
+| large A vs B, step `sample` | 1.357 | 1.382 | 1.357 (337) |
+| large A vs B, step `measure` | 1.416 | 1.441 | 1.416 (260) |
+| 200 null pairs, range | 1.180 to 1.192 | 1.191 to 1.202 | 1.180 to 1.192 |
+
+Why they differ is the same reason as for the real sets above: the post's synthetic limits were
+printed by the pre-release of Trace the study ran on 2026-09-28, which used Schoenfeld's
+formula on the number of deaths (80% power, α = 0.05), and the released Trace computes the
+limit from the log-rank's own variance, which comes out larger. Schoenfeld's formula on the deaths
+0.2.0 counts gives every one of the post's figures exactly (last column). No verdict changes:
+the large pairs stay under the 1.3 ceiling, the small unchanged pair stays *too small to tell*,
+and no null pair is *too small to tell*. The repository keeps the post's figures and prints
+both. One change in behaviour, not in a number: *too small to tell* on the small unchanged pair
+now exits with status 0 where the pre-release exited 2 (`compare/small-A-vs-A2.exit`).
+
 ## Reproduce it
 
 From a fresh clone, with Python 3.11 or 3.12, git, bash and network access (to fetch the
@@ -154,6 +241,10 @@ python scripts/fetch_public.py
 bash scripts/rerun.sh
 python scripts/check_numbers.py
 bash scripts/control.sh
+
+(cd synthetic && shasum -a 256 -c SHA256SUMS --quiet)
+bash scripts/synthetic.sh
+python scripts/check_synthetic.py
 ```
 
 `scripts/fetch_public.py` prints:
@@ -163,8 +254,8 @@ tau2 R.1 pair: 402 files match, public/same-run-twice/runs
 calibration card v2: sha256 matches, public/calibration/episodes.jsonl
 ```
 
-`scripts/rerun.sh` and `scripts/control.sh` write `out/`, which equals `results/expected/`
-file for file (`diff -r out results/expected` prints nothing). `scripts/check_numbers.py` prints one line per
+`scripts/rerun.sh`, `scripts/control.sh` and `scripts/synthetic.sh` write `out/`, which equals
+`results/expected/` file for file (`diff -r out results/expected` prints nothing). `scripts/check_numbers.py` prints one line per
 number in the post (35 in all) beside the rerun's value, marks the four differences above as
 explained, and ends:
 
@@ -172,10 +263,23 @@ explained, and ends:
 35 numbers checked; 0 unexpected
 ```
 
+`scripts/check_synthetic.py` does the same for the synthetic half, then prints the detection
+limits table above, and ends:
+
+```text
+47 figures checked; 0 unexpected
+```
+
+`scripts/synthetic.sh` runs Trace 208 times and takes a few minutes; the rest takes about a
+minute.
+
 The tests do all of this in one command, plus a check of the stored runs' checksums and a scan
 for local paths. `tests/test_control.py` makes a fresh virtualenv of its own, installs
 `poisson-prove==0.5.0` and `poisson-trace==0.2.0` from PyPI into it, runs `scripts/control.sh`
-and compares every file with `results/expected/humaneval-control/` byte for byte:
+and compares every file with `results/expected/humaneval-control/` byte for byte.
+`tests/test_synthetic.py` checks both `SHA256SUMS` files under `synthetic/` and `study/`, runs
+`scripts/synthetic.sh` and `scripts/check_synthetic.py`, and compares every file with
+`results/expected/synthetic/`:
 
 ```console
 python -m pip install pytest==9.2.0
@@ -196,10 +300,14 @@ scipy 1.17.1.
 | `scripts/fetch_public.py` | fetches the R.1 pair and the calibration card from their public homes and checks them by sha256 |
 | `scripts/check_numbers.py` | the post's real-data numbers beside the rerun's |
 | `scripts/control.sh` | the HumanEval pair as a control: Prove's paired comparison and Trace's fix-check |
+| `synthetic/` | the synthetic study's six main runs and 400 null-pair runs, as stored, with the run ids, the pair list and `SHA256SUMS` |
+| `study/` | the synthetic study's policy package, locked files, sweeps and scripts, as run on 2026-09-28 |
+| `scripts/synthetic.sh`, `scripts/null_pairs.py` | the synthetic half's comparisons, re-run rule and consistency measure, and the 200 null pairs |
+| `scripts/check_synthetic.py` | the post's synthetic figures and detection limits beside the rerun's |
 | `results/expected/` | the rerun's output with the packages above |
 | `PREREGISTRATION.md` | the launch study's pre-registration, committed before any run (2026-09-28) |
 | `PREREGISTRATION-REAL-DATA.md` | the real-data pre-registration, committed before any real-data outcome was computed (2026-09-28) |
-| `tests/test_rerun.py`, `tests/test_control.py` | the rerun test; the control's test, from a fresh virtualenv |
+| `tests/test_rerun.py`, `tests/test_control.py`, `tests/test_synthetic.py` | the rerun test; the control's test, from a fresh virtualenv; the synthetic half's test |
 
 The stored runs were written by Prove's pre-release, whose package was named `proofload`; that
 name stays in the runs' manifests and trace schema (`proofload.trace/1`) and in the
@@ -220,9 +328,10 @@ released packages from this layout:
 - `rerun.sh` is the runner of 2026-09-28 (`run_real.sh`) ported from zsh to bash. It reads the
   R.1 pair from its own store (`R1`), takes `poisson-trace` from `PATH` (or `TRACE`), uses
   relative paths with defaults, hashes the card with Python instead of `shasum`, and leaves out
-  the last step, the consistency measure on the launch study's synthetic runs, whose store is
-  not in this repository. The four real sets' commands, their arguments and their order are
-  unchanged.
+  the last step, the consistency measure on the launch study's synthetic runs, which
+  `scripts/synthetic.sh` now runs with the same arguments on `synthetic/runs`, reading the
+  re-run rule's counts from its own output rather than from the study's filed copy. The four
+  real sets' commands, their arguments and their order are unchanged.
 
 The edits to the two pre-registrations are listed at the top of each file.
 
@@ -232,10 +341,12 @@ The edits to the two pre-registrations are listed at the top of each file.
   temperatures 0, 0.7 and 1.0. A different agent can sit outside 11% to 33%.
 - **A real fix.** No set holds an agent before and after a real change on the same inputs;
   this measures how often re-running "fixes" a failure when nothing changed.
-- **The synthetic study.** The post's synthetic figures (73% and 98% on an agent that fails by
-  pure chance, the planted change and the 200 null pairs) come from the launch study's
-  synthetic runs, which are not in this repository. `PREREGISTRATION.md` is here because the
-  real-data pre-registration is an addendum to it.
+- **Real agents, from the synthetic study.** Its agent is scripted and its change planted by
+  construction; it shows the re-run rule's arithmetic and Trace's behaviour where the answer is
+  known. The null pairs measure Trace's false-positive rate on that synthetic workload only.
+- **Fresh synthetic runs.** The six runs and the null pairs are read from the store. Running the
+  sweeps again needs Prove's pre-release, which `study/` imports, and gives new runs under the
+  same rules, not these.
 - **Trace on the calibration card.** Its records have no span trace, so it has the re-run rule
   and the consistency measure only.
 - **Why HumanEval/129 changed.** The runs record that it did, not why.

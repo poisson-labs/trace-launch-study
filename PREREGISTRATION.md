@@ -6,10 +6,12 @@ before any run of the study. The text is unchanged except for the edits listed h
 # About this copy
 
 This is the pre-registration of the synthetic launch study, as it was committed before any run
-(sha256 of the filed file: `07d094a26695f6af2b2c5b1dd49a1196da51fc8335249ff4d9171ed25c18c1df`). The study's own files (`study/`), its stores and its
-`evidence/` are not in this repository; this file is published because the real-data
-pre-registration (`PREREGISTRATION-REAL-DATA.md`) is an addendum to it and refers to its
-sections. Its §13 says "None": the real-data addendum was kept in a separate file so that this
+(sha256 of the filed file: `07d094a26695f6af2b2c5b1dd49a1196da51fc8335249ff4d9171ed25c18c1df`). The study's own files are in
+`study/`, byte for byte as they were run, and its stores are in `synthetic/` (the six main runs
+in `synthetic/runs/`, the null pairs' runs in `synthetic/null-pairs/`). Of its `evidence/`, the
+two files a rerun needs are in `synthetic/`: the run ids (`run-ids.txt`) and the list of null
+pairs (`null-pairs.jsonl`, filed as `false-alarm-pairs.jsonl`). The real-data pre-registration
+(`PREREGISTRATION-REAL-DATA.md`) is an addendum to this one and refers to its sections. Its §13 says "None": the real-data addendum was kept in a separate file so that this
 one stayed unchanged.
 
 Edits made for publication, 12 in all, none to a definition, threshold, count, result or date:
