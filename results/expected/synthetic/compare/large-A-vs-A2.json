@@ -1,0 +1,323 @@
+{
+  "schema": "poisson-trace.compare/1",
+  "verdict": "no significant difference",
+  "sentence": "the gap could be chance",
+  "prove": {
+    "version": "0.5.0",
+    "store": "synthetic/runs"
+  },
+  "runs": {
+    "a": {
+      "run_id": "20260928T195532Z-4e4e",
+      "run_name": "tasks-trace-launch-study@v1 2026-09-28 d",
+      "target_id": "tasks-trace-launch-study@v1",
+      "t_unit": "turns",
+      "status": "complete",
+      "cap": null,
+      "tally": {
+        "rows": 2000,
+        "with_outcome": 2000,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      },
+      "placement": {
+        "placed": 2000,
+        "died": 532,
+        "ended": 1468,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    },
+    "b": {
+      "run_id": "20260928T195535Z-d088",
+      "run_name": "tasks-trace-launch-study@v1 2026-09-28 e",
+      "target_id": "tasks-trace-launch-study@v1",
+      "t_unit": "turns",
+      "status": "complete",
+      "cap": null,
+      "tally": {
+        "rows": 2000,
+        "with_outcome": 2000,
+        "no_outcome": 0,
+        "timed_out": 0,
+        "infra": 0,
+        "other": 0
+      },
+      "placement": {
+        "placed": 2000,
+        "died": 523,
+        "ended": 1477,
+        "timed out": 0,
+        "capped": 0,
+        "excluded": {
+          "no trace": 0,
+          "unreadable trace": 0,
+          "no leaf span": 0,
+          "no outcome, not a timeout": 0
+        }
+      }
+    }
+  },
+  "events": [
+    "wrong_state"
+  ],
+  "clock": {
+    "unit": "leaf span index",
+    "by": "step"
+  },
+  "at": [
+    {
+      "step": 1,
+      "survival_a": 0.897,
+      "survival_b": 0.9065,
+      "diff": 0.009499999999999953,
+      "lo": -0.008500000000000063,
+      "hi": 0.02850000000000008
+    },
+    {
+      "step": 2,
+      "survival_a": 0.8069999999999999,
+      "survival_b": 0.8235,
+      "diff": 0.01650000000000007,
+      "lo": -0.010000000000000009,
+      "hi": 0.04251250000000002
+    },
+    {
+      "step": 3,
+      "survival_a": 0.734,
+      "survival_b": 0.7384999999999999,
+      "diff": 0.0044999999999999485,
+      "lo": -0.022512499999999963,
+      "hi": 0.03200000000000003
+    }
+  ],
+  "comparison": {
+    "cells": 50,
+    "excluded_cells": {
+      "a_only": 0,
+      "b_only": 0
+    },
+    "observed_a": 532.0,
+    "expected_a": 523.8621880418139,
+    "variance": 237.19757636483817,
+    "statistic": 0.2791933395008096,
+    "p": 0.5972304185760609,
+    "alpha": 0.05,
+    "direction": "runs die earlier in A (before) than in B (after): runs die later in B",
+    "paired": false,
+    "hazard_ratio": 0.9662736936580706,
+    "hazard_ratio_lo": 0.8508082785607599,
+    "hazard_ratio_hi": 1.0974092220106817,
+    "mde_hazard_ratio": 1.1995022843316612,
+    "max_mde_hr": 1.3,
+    "verdict": "no significant difference",
+    "guidance": null
+  },
+  "per_cause": [
+    {
+      "cause": "measure",
+      "deaths_a": 146,
+      "deaths_b": 170,
+      "statistic": 1.2656216899506083,
+      "p": 0.2605896576720189,
+      "q": 0.35938185742402834,
+      "mde_hazard_ratio": 1.3953640542252126
+    },
+    {
+      "cause": "review",
+      "deaths_a": 206,
+      "deaths_b": 187,
+      "statistic": 1.02075951179355,
+      "p": 0.3123389185504071,
+      "q": 0.35938185742402834,
+      "mde_hazard_ratio": 1.3470931006622355
+    },
+    {
+      "cause": "sample",
+      "deaths_a": 180,
+      "deaths_b": 166,
+      "statistic": 0.8400521461471083,
+      "p": 0.35938185742402834,
+      "q": 0.35938185742402834,
+      "mde_hazard_ratio": 1.3731119729048062
+    }
+  ],
+  "steps": {
+    "a": [
+      {
+        "step": 1,
+        "reached": 2000,
+        "ended_here": 206,
+        "ends": {
+          "died": 206,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "review",
+            "count": 206
+          }
+        ],
+        "labels": [
+          {
+            "label": "review",
+            "count": 2000
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 1794,
+        "ended_here": 180,
+        "ends": {
+          "died": 180,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "sample",
+            "count": 180
+          }
+        ],
+        "labels": [
+          {
+            "label": "sample",
+            "count": 1794
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 1614,
+        "ended_here": 1614,
+        "ends": {
+          "died": 146,
+          "ended": 1468,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "measure",
+            "count": 146
+          }
+        ],
+        "labels": [
+          {
+            "label": "measure",
+            "count": 1614
+          }
+        ]
+      }
+    ],
+    "b": [
+      {
+        "step": 1,
+        "reached": 2000,
+        "ended_here": 187,
+        "ends": {
+          "died": 187,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "review",
+            "count": 187
+          }
+        ],
+        "labels": [
+          {
+            "label": "review",
+            "count": 2000
+          }
+        ]
+      },
+      {
+        "step": 2,
+        "reached": 1813,
+        "ended_here": 166,
+        "ends": {
+          "died": 166,
+          "ended": 0,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "sample",
+            "count": 166
+          }
+        ],
+        "labels": [
+          {
+            "label": "sample",
+            "count": 1813
+          }
+        ]
+      },
+      {
+        "step": 3,
+        "reached": 1647,
+        "ended_here": 1647,
+        "ends": {
+          "died": 170,
+          "ended": 1477,
+          "timed out": 0,
+          "capped": 0
+        },
+        "died_by": [
+          {
+            "label": "measure",
+            "count": 170
+          }
+        ],
+        "labels": [
+          {
+            "label": "measure",
+            "count": 1647
+          }
+        ]
+      }
+    ]
+  },
+  "cannot_say": [
+    "The step index is where the run stopped, not why. A run that died at a tool step may have gone wrong three steps earlier.",
+    "Capped runs are censored at their last recorded step. If they would have died soon after, the curve is optimistic by that much. A run that timed out ends where it stopped, counted beside the kinds and not as a death; the header counts both.",
+    "Excluded rows are not on the curve; the header counts them by reason.",
+    "On one run, this is a description. Only a comparison of two stored runs on the same cells says whether anything moved, and only within what it could not have detected."
+  ],
+  "failure_taxonomy_diff": {
+    "taxonomy_sha256": {
+      "a": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba",
+      "b": "0c4fdf47aa7f7f88f5f1c3712bd2f662d8aafac08e6dfa50a84107c2c75706ba"
+    },
+    "same_rules": true,
+    "tries": {
+      "a": 2000,
+      "b": 2000
+    },
+    "kinds": [
+      {
+        "failure_kind": "tool_error",
+        "a": 532,
+        "b": 523
+      }
+    ],
+    "signals": []
+  },
+  "next": "poisson-trace fix-check \"tasks-trace-launch-study@v1 2026-09-28 d\" \"tasks-trace-launch-study@v1 2026-09-28 e\" --store synthetic/runs --event wrong_state --inputs all"
+}

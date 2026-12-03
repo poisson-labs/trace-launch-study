@@ -1,0 +1,26 @@
+{
+ "label": "large A vs B",
+ "store": "synthetic/runs",
+ "a": "20260928T195532Z-4e4e",
+ "candidate": "20260928T195539Z-d1d7",
+ "events": [
+  "wrong_state"
+ ],
+ "rows_a": 2000,
+ "rows_candidate": 2000,
+ "replicates": 40,
+ "failing_inputs_in_a": 532,
+ "deaths_in_candidate": 693,
+ "fixed_on_one_rerun": 351,
+ "fixed_on_one_rerun_share": 0.6597744360902256,
+ "fixed_on_one_rerun_wilson95": [
+  0.618497257968248,
+  0.6987607615118383
+ ],
+ "fixed_within_three_reruns": 511,
+ "fixed_within_three_reruns_share": 0.9605263157894737,
+ "fixed_within_three_reruns_wilson95": [
+  0.9404105971667757,
+  0.9740389883934727
+ ]
+}

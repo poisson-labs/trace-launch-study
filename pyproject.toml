@@ -1,7 +1,7 @@
 [project]
 name = "trace-launch-study"
 version = "1.0.0"
-description = "The stored runs, the analysis scripts and the pre-registrations behind the post \"11% to 33%\": how often re-running a failing input on an unchanged agent brings it back \"fixed\", on four real agents"
+description = "The stored runs, the analysis scripts and the pre-registrations behind the post \"11% to 33%\": how often re-running a failing input on an unchanged agent brings it back \"fixed\", on four real agents and a synthetic one"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.11,<3.13"
@@ -43,3 +43,5 @@ target-version = "py311"
 "scripts/naive.py" = ["ALL"]
 "scripts/view.py" = ["ALL"]
 "scripts/consistency.py" = ["ALL"]
+# The synthetic study's package and scripts, kept byte for byte as they were run on 2026-09-28.
+"study/**" = ["ALL"]

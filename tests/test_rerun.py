@@ -16,6 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED = ROOT / "results" / "expected"
 OUT = ROOT / "out"
+# The folders scripts/rerun.sh writes; scripts/control.sh and scripts/synthetic.sh write the others.
+REAL_SETS = {"tau2-r1", "tau2-t4a", "humaneval", "calibration"}
 
 
 def _sha256(path: Path) -> str:
@@ -56,7 +58,7 @@ def test_rerun_reproduces_the_committed_outputs_and_the_post() -> None:
     expected = sorted(
         str(p.relative_to(EXPECTED))
         for p in EXPECTED.rglob("*")
-        if p.is_file() and p.relative_to(EXPECTED).parts[0] != "humaneval-control"
+        if p.is_file() and p.relative_to(EXPECTED).parts[0] in REAL_SETS
     )
     written = sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file())
     assert written == expected
