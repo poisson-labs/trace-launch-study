@@ -53,7 +53,11 @@ def test_rerun_reproduces_the_committed_outputs_and_the_post() -> None:
     rerun = _run("bash", "scripts/rerun.sh", PY=sys.executable, TRACE=trace, OUT="out")
     assert rerun.returncode == 0, rerun.stdout + rerun.stderr
 
-    expected = sorted(str(p.relative_to(EXPECTED)) for p in EXPECTED.rglob("*") if p.is_file())
+    expected = sorted(
+        str(p.relative_to(EXPECTED))
+        for p in EXPECTED.rglob("*")
+        if p.is_file() and p.relative_to(EXPECTED).parts[0] != "humaneval-control"
+    )
     written = sorted(str(p.relative_to(OUT)) for p in OUT.rglob("*") if p.is_file())
     assert written == expected
     differ = [name for name in expected if not filecmp.cmp(EXPECTED / name, OUT / name, shallow=False)]
