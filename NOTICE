@@ -141,6 +141,17 @@ That is the public text of the agreement. The terms on the account that made the
 were not separately reviewed for this notice.
 
 --------------------------------------------------------------------------------
+The synthetic study's runs and package
+
+The runs under synthetic/ were written by the launch study's own scripted policy (study/),
+run on the engine of Poisson Tasks (https://github.com/poisson-labs/tasks, MIT, Poisson
+Labs). No model was called. They hold task seeds, outcomes, step spans and engine hashes;
+no third-party text, data or code. study/ is Poisson Labs' code under this repository's
+license. It imports Prove's pre-release (package proofload) and poisson-tasks, which
+requirements.txt does not install: the analysis reads the stored runs with the released
+packages and does not import study/.
+
+--------------------------------------------------------------------------------
 Sets read from other repositories, not copied here
 
 scripts/fetch_public.py downloads two sets into public/ (not tracked) and checks them by

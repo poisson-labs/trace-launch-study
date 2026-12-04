@@ -1,0 +1,26 @@
+# The Trace Launch Study's small sweep: 50 tasks x 2 replicates per arm.
+# Fixed by the pre-registration, 2026-09-28. The task axis holds Tasks' task seeds; every
+# other axis is a single value the target checks. No [capture], [chaos] or [declare].
+target_id = "tasks-trace-launch-study@v1"
+t_unit = "turns"
+replicates = 2
+
+[axes.task]
+type = "categorical"
+values = [131222029, 172542868, 282696320, 364937263, 466543831, 499966959, 509536068, 523222938, 543910508, 551392673, 577437605, 580076969, 627652926, 638973069, 767412425, 791120756, 806457676, 839711162, 858961746, 873668850, 891652664, 917198434, 966987691, 974826380, 996966439, 1143998371, 1184942701, 1197794445, 1243388369, 1289451658, 1308198978, 1362936203, 1435055469, 1446033284, 1484460585, 1561422575, 1613601600, 1636846915, 1645340971, 1680152307, 1700502328, 1710886713, 1763995905, 1774800785, 1841025947, 1861201197, 1905778333, 1908846522, 2007052758, 2075488603]
+
+[axes.slack]
+type = "continuous"
+values = [4]
+
+[axes.horizon]
+type = "continuous"
+values = [8]
+
+[axes.strictness]
+type = "categorical"
+values = ["strict"]
+
+[axes.generator_hash]
+type = "categorical"
+values = ["9008bbf9a0030afccd250dd0102182916625fef12679829938ace641802ddad6"]

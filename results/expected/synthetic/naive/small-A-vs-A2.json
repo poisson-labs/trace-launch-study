@@ -1,0 +1,26 @@
+{
+ "label": "small A vs A'",
+ "store": "synthetic/runs",
+ "a": "20260928T195529Z-fb61",
+ "candidate": "20260928T195530Z-33e9",
+ "events": [
+  "wrong_state"
+ ],
+ "rows_a": 100,
+ "rows_candidate": 100,
+ "replicates": 2,
+ "failing_inputs_in_a": 28,
+ "deaths_in_candidate": 20,
+ "fixed_on_one_rerun": 23,
+ "fixed_on_one_rerun_share": 0.8214285714285714,
+ "fixed_on_one_rerun_wilson95": [
+  0.6440857505322257,
+  0.9212149810424002
+ ],
+ "fixed_within_three_reruns": 28,
+ "fixed_within_three_reruns_share": 1.0,
+ "fixed_within_three_reruns_wilson95": [
+  0.8793566935605293,
+  1.0
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "label": "synthetic large A vs A'",
+ "store": "synthetic/runs",
+ "a": "20260928T195532Z-4e4e",
+ "candidate": "20260928T195535Z-d088",
+ "events": [
+  "wrong_state"
+ ],
+ "bootstrap": {
+  "resamples": 2000,
+  "seed": 0,
+  "unit": "cell"
+ },
+ "naive_json_checked": "out/synthetic/naive/large-A-vs-A2.json",
+ "overall": {
+  "episodes": 4000,
+  "failures": 1055,
+  "p": 0.26375,
+  "C": 0.2673705681204631,
+  "kappa": 0.004917579790102723,
+  "failing_inputs_in_a": 532,
+  "fixed_on_one_rerun": 390,
+  "fixed_on_one_rerun_share": 0.7330827067669173,
+  "fixed_within_three_reruns": 523,
+  "fixed_within_three_reruns_share": 0.9830827067669173,
+  "cells": 50,
+  "cells_always_fail": 0,
+  "cells_never_fail": 0,
+  "cells_mixed": 50,
+  "share_of_failures_in_always_failing_cells": 0.0,
+  "task_clustered_95": {
+   "p": [
+    0.2475,
+    0.28075
+   ],
+   "C": [
+    0.24971909916849178,
+    0.2853169493694394
+   ],
+   "kappa": [
+    -0.002223397689970706,
+    0.012119128224915333
+   ],
+   "fixed_on_one_rerun_share": [
+    0.6978001086366105,
+    0.7685379418364631
+   ],
+   "fixed_within_three_reruns_share": [
+    0.971263334160258,
+    0.992674327500653
+   ]
+  }
+ }
+}
